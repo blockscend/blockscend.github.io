@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blockscend: você chega ao topo? | Jogo grátis para Android</title>
+<meta name="description" content="Blockscend é um jogo de plataforma e escalada em blocos para Android. 50 fases em 7 mundos, chefes, corrida online com até 4 amigos e modo acorrentado em dupla. Grátis na Google Play.">
+<link rel="canonical" href="https://blockscend.github.io/">
+<meta name="theme-color" content="#120c3a">
+<meta name="color-scheme" content="dark">
+<meta name="author" content="Naves Games">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Naves Games">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://blockscend.github.io/">
+<meta property="og:title" content="Blockscend: você chega ao topo?">
+<meta property="og:description" content="Escale 50 fases em 7 mundos, enfrente chefes e corra online com até 4 amigos. Grátis na Google Play.">
+<meta property="og:image" content="https://blockscend.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo do Blockscend sobre plataformas de blocos flutuando no céu, com a frase Você chega ao topo?">
+<meta property="og:video" content="https://blockscend.github.io/midia/trailer_720.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blockscend: você chega ao topo?">
+<meta name="twitter:description" content="Escale 50 fases em 7 mundos, enfrente chefes e corra online com até 4 amigos. Grátis na Google Play.">
+<meta name="twitter:image" content="https://blockscend.github.io/og.jpg">
+<meta name="twitter:image:alt" content="Logo do Blockscend sobre plataformas de blocos flutuando no céu">
+
+<meta name="google-play-app" content="app-id=com.navesgames.blockyrun">
+<link rel="alternate" href="android-app://com.navesgames.blockyrun/https/play.google.com/store/apps/details?id=com.navesgames.blockyrun">
+
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<link rel="preload" href="fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/logo.webp" as="image" type="image/webp">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["VideoGame", "MobileApplication"],
+  "name": "Blockscend",
+  "description": "Jogo de plataforma e escalada em blocos para Android: 50 fases em 7 mundos, chefes, corrida online com até 4 amigos e modo acorrentado em dupla.",
+  "url": "https://blockscend.github.io/",
+  "sameAs": "https://play.google.com/store/apps/details?id=com.navesgames.blockyrun",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.navesgames.blockyrun",
+  "image": "https://blockscend.github.io/og.jpg",
+  "screenshot": [
+    "https://blockscend.github.io/img/mundos/1-pastel.webp",
+    "https://blockscend.github.io/img/mundos/6-cyber.webp",
+    "https://blockscend.github.io/img/mundos/7-forja.webp"
+  ],
+  "trailer": {
+    "@type": "VideoObject",
+    "name": "Trailer do Blockscend",
+    "description": "Trailer de 15 segundos do Blockscend.",
+    "contentUrl": "https://blockscend.github.io/midia/trailer_720.mp4",
+    "thumbnailUrl": "https://blockscend.github.io/img/hero-poster.webp",
+    "uploadDate": "2026-12-16"
+  },
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "genre": ["Plataforma", "Ação", "Multijogador"],
+  "gamePlatform": "Android",
+  "playMode": ["SinglePlayer", "MultiPlayer", "CoOp"],
+  "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4},
+  "inLanguage": ["pt-BR", "en", "es", "fr", "de", "ru", "zh", "ja", "ko", "id"],
+  "publisher": {"@type": "Organization", "name": "Naves Games", "email": "xandytiradao@gmail.com", "url": "https://blockscend.github.io/"},
+  "author": {"@type": "Organization", "name": "Naves Games"},
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=com.navesgames.blockyrun"}
+}
+</script>
+
+<style>
+@font-face { font-family: "Lilita One"; src: url("fonts/lilita-one.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+
+:root {
+  --bg: #0d0930;
+  --bg2: #160f45;
+  --ink: #ffffff;
+  --soft: #c9c3ee;
+  --muted: #9a93c8;
+  --gold: #ffc93a;
+  --gold2: #ff9a2e;
+  --sky: #38bdff;
+  --mint: #3ee6a8;
+  --pink: #ff5fa8;
+  --violet: #8b5cff;
+  --card: rgba(255,255,255,.06);
+  --line: rgba(255,255,255,.12);
+  --radius: 22px;
+  --display: "Lilita One", "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+  --body: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --max: 1180px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--body); overflow-x: hidden; }
+img, video, svg { display: block; max-width: 100%; }
+a { color: var(--sky); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+.wrap { width: min(100% - 40px, var(--max)); margin-inline: auto; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--gold); color: #1a1040; padding: 10px 16px; border-radius: 10px; font-weight: 800; text-decoration: none; }
+.skip:focus { top: 12px; }
+
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.05; margin: 0; letter-spacing: .3px; }
+h2 { font-size: clamp(34px, 6vw, 56px); text-wrap: balance; }
+h3 { font-size: 26px; }
+p { margin: 0; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 13px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--gold); }
+.eyebrow::before { content: ""; width: 10px; height: 10px; background: currentColor; border-radius: 2px; transform: rotate(45deg); }
+.grad { background: linear-gradient(180deg, #fff6c4 0%, #ffd54d 40%, #ffab3a 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.grad-sky { background: linear-gradient(180deg, #d9f4ff 0%, var(--sky) 60%, #1f8bff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lead { color: var(--soft); font-size: clamp(17px, 2.2vw, 20px); }
+section { position: relative; }
+.sec { padding: clamp(64px, 8vw, 104px) 0; }
+.sec-head { max-width: 720px; margin-bottom: clamp(32px, 5vw, 56px); display: grid; gap: 14px; }
+.sec-head.center { margin-inline: auto; text-align: center; justify-items: center; }
+
+/* ---------- barra superior ---------- */
+.top { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background .3s, box-shadow .3s, backdrop-filter .3s; }
+.top.solid { background: rgba(13,9,48,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 1px 0 var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 24px; height: 64px; }
+.top .brand img { height: 34px; width: auto; }
+.top nav { display: none; margin-left: auto; gap: 26px; }
+.top nav a { color: var(--soft); text-decoration: none; font-weight: 700; font-size: 15px; }
+.top nav a:hover { color: #fff; }
+.pill { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: linear-gradient(180deg, #ffe07a, var(--gold) 50%, var(--gold2)); color: #2a1600; font-weight: 900; font-size: 15px; text-decoration: none; box-shadow: 0 6px 18px rgba(255,170,40,.35), inset 0 -3px 0 rgba(0,0,0,.15); white-space: nowrap; }
+.pill:hover { filter: brightness(1.06); }
+.top .brand { transition: opacity .3s; }
+.top:not(.solid) .brand { opacity: 0; pointer-events: none; }
+@media (min-width: 960px) { .top nav { display: flex; } .pill { margin-left: 0; } .top:not(.solid) .brand { opacity: 1; pointer-events: auto; } }
+
+/* ---------- hero ---------- */
+.hero { min-height: 100svh; padding: 96px 0 40px; overflow: hidden; isolation: isolate;
+  background:
+    radial-gradient(120% 70% at 80% 10%, rgba(139,92,255,.55), transparent 60%),
+    radial-gradient(90% 60% at 0% 30%, rgba(56,189,255,.35), transparent 60%),
+    radial-gradient(70% 50% at 50% 105%, rgba(255,95,168,.45), transparent 70%),
+    linear-gradient(180deg, #120c3a 0%, #1d1157 55%, #2a1366 100%); }
+.stars { position: absolute; inset: 0; z-index: -2; opacity: .7;
+  background-image: radial-gradient(1.5px 1.5px at 12% 18%, #fff, transparent), radial-gradient(1px 1px at 32% 8%, #fff, transparent), radial-gradient(1.5px 1.5px at 58% 22%, #fff, transparent), radial-gradient(1px 1px at 78% 12%, #fff, transparent), radial-gradient(1px 1px at 90% 34%, #fff, transparent), radial-gradient(1.5px 1.5px at 22% 44%, #fff, transparent), radial-gradient(1px 1px at 68% 40%, #fff, transparent), radial-gradient(1px 1px at 44% 30%, #fff, transparent); }
+.floor { position: absolute; left: -50%; right: -50%; bottom: -10%; height: 46%; z-index: -1; transform: perspective(500px) rotateX(62deg); transform-origin: bottom;
+  background-image: linear-gradient(rgba(56,189,255,.55) 2px, transparent 2px), linear-gradient(90deg, rgba(56,189,255,.55) 2px, transparent 2px); background-size: 64px 64px;
+  -webkit-mask-image: linear-gradient(to top, #000 10%, transparent 85%); mask-image: linear-gradient(to top, #000 10%, transparent 85%); }
+.cube { position: absolute; z-index: -1; width: var(--s, 60px); filter: drop-shadow(0 18px 24px rgba(0,0,0,.35)); animation: bob 7s ease-in-out infinite; }
+.c1 { --s: 46px; left: -10px; top: 44%; }
+.c2 { --s: 36px; right: -4px; top: 36%; animation-delay: -2s; }
+@media (min-width: 960px) { .c1 { --s: 64px; left: 4%; top: 18%; } .c2 { --s: 44px; right: 6%; top: 14%; } }
+.c3 { --s: 84px; right: 2%; bottom: 16%; animation-delay: -4s; display: none; }
+.c4 { --s: 38px; left: 42%; top: 9%; animation-delay: -1s; display: none; }
+.c5 { --s: 56px; left: 6%; bottom: 10%; animation-delay: -3s; display: none; }
+@keyframes bob { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-16px) rotate(3deg); } }
+
+.hero-grid { display: grid; gap: 40px; align-items: center; justify-items: center; text-align: center; }
+.hero-copy { display: grid; gap: 20px; justify-items: center; max-width: 620px; }
+.hero-logo { width: min(78vw, 420px); height: auto; filter: drop-shadow(0 14px 30px rgba(0,0,0,.45)); }
+.hero h1 { font-size: clamp(42px, 9vw, 76px); filter: drop-shadow(0 5px 0 rgba(10,6,40,.55)); }
+.hero .lead { max-width: 520px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 0; margin: 0; list-style: none; }
+.chips li { padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); font-weight: 800; font-size: 14px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: center; }
+.badge { display: inline-block; border-radius: 12px; transition: transform .2s; }
+.badge:hover { transform: translateY(-2px); }
+.badge svg { width: 220px; height: auto; }
+.badge.big svg { width: 250px; }
+.ghost { display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border-radius: 14px; border: 1.5px solid rgba(255,255,255,.3); background: rgba(255,255,255,.06); color: #fff; font: 800 16px var(--body); cursor: pointer; }
+.ghost:hover { background: rgba(255,255,255,.12); }
+.ghost .play { width: 28px; height: 28px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+.ghost .play::after { content: ""; border-left: 10px solid #1d1157; border-top: 6px solid transparent; border-bottom: 6px solid transparent; margin-left: 3px; }
+.free-note { color: var(--muted); font-size: 14px; }
+
+/* celular */
+.phone-stage { position: relative; }
+.phone-stage::before { content: ""; position: absolute; inset: 8% -18% 0; background: radial-gradient(closest-side, rgba(255,201,58,.45), transparent); filter: blur(20px); z-index: -1; }
+.phone { position: relative; width: min(68vw, 300px); aspect-ratio: 9 / 19.2; border-radius: 44px; padding: 11px; background: linear-gradient(145deg, #3a3560, #14112b 45%, #2b2650); box-shadow: 0 40px 80px rgba(0,0,0,.55), 0 0 0 1.5px rgba(255,255,255,.12), inset 0 0 0 2px rgba(255,255,255,.06); }
+.phone::after { content: ""; position: absolute; top: 20px; left: 50%; width: 30%; height: 22px; transform: translateX(-50%); border-radius: 20px; background: #05040d; }
+.phone .screen { width: 100%; height: 100%; border-radius: 34px; overflow: hidden; background: #6cc3ff; }
+.phone video, .phone img { width: 100%; height: 100%; object-fit: cover; }
+
+@media (min-width: 960px) {
+  .hero { display: grid; align-items: center; padding-top: 80px; }
+  .hero-grid { grid-template-columns: 1.15fr .85fr; text-align: left; justify-items: start; }
+  .hero-copy { justify-items: start; }
+  .chips, .cta-row { justify-content: flex-start; }
+  .phone-stage { justify-self: center; }
+  .phone { width: 330px; transform: rotate(4deg); }
+  .c3, .c4, .c5 { display: block; }
+}
+
+/* ---------- faixa de números ---------- */
+.facts { border-block: 1px solid var(--line); background: linear-gradient(90deg, rgba(56,189,255,.08), rgba(139,92,255,.1), rgba(255,95,168,.08)); }
+.facts ul { list-style: none; margin: 0 auto; padding: 26px 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 12px; text-align: center; }
+.facts strong { display: block; font: 400 clamp(36px, 6vw, 52px)/1 var(--display); }
+.facts span { color: var(--soft); font-weight: 700; font-size: 15px; }
+@media (min-width: 760px) { .facts ul { grid-template-columns: repeat(4, 1fr); } }
+
+/* ---------- modos ---------- */
+.modes { display: grid; gap: 22px; }
+.mode { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--card); border: 1px solid var(--line); display: grid; grid-template-rows: auto 1fr; transition: transform .3s, box-shadow .3s; }
+.mode:hover { transform: translateY(-4px); box-shadow: 0 24px 50px rgba(0,0,0,.35); }
+.mode .media { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: #6cc3ff; }
+.mode .media video, .mode .media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mode .media::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, rgba(13,9,48,.95)); }
+.mode .tag { position: absolute; z-index: 2; left: 16px; top: 16px; padding: 6px 12px; border-radius: 999px; font-weight: 900; font-size: 13px; letter-spacing: .6px; text-transform: uppercase; color: #1a1040; }
+.mode .body { padding: 0 24px 26px; margin-top: -54px; position: relative; z-index: 2; display: grid; gap: 10px; }
+.mode p { color: var(--soft); }
+.t-gold { background: var(--gold); } .t-sky { background: var(--sky); } .t-pink { background: var(--pink); }
+@media (min-width: 760px) { .modes { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---------- mundos ---------- */
+.worlds-sec { background: linear-gradient(180deg, var(--bg) 0%, #140d40 100%); }
+.worlds { display: grid; grid-auto-flow: column; grid-auto-columns: 82%; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 18px; margin: 0 -20px; list-style: none; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.25) transparent; }
+.world { scroll-snap-align: center; position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 16 / 10; background: #222; box-shadow: 0 16px 36px rgba(0,0,0,.35); }
+.world img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.world:hover img { transform: scale(1.05); }
+.world .cap { position: absolute; inset: auto 0 0 0; padding: 40px 18px 16px; background: linear-gradient(transparent, rgba(8,5,30,.92)); display: grid; gap: 2px; }
+.world .num { font-weight: 900; font-size: 12px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--w, var(--gold)); }
+.world h3 { font-size: 24px; }
+.world small { color: var(--soft); font-weight: 700; font-size: 14px; }
+.swipe-hint { color: var(--muted); font-size: 14px; font-weight: 700; margin-top: 6px; }
+@media (min-width: 900px) {
+  .worlds { grid-auto-flow: row; grid-template-columns: repeat(12, 1fr); grid-auto-rows: clamp(240px, 26vw, 320px); overflow: visible; margin: 0; padding: 0; gap: 18px; }
+  .world { grid-column: span 4; aspect-ratio: auto; height: 100%; }
+  .world:nth-child(1), .world:nth-child(7) { grid-column: span 7; }
+  .world:nth-child(2), .world:nth-child(6) { grid-column: span 5; }
+  .world h3 { font-size: 28px; }
+  .swipe-hint { display: none; }
+}
+
+/* ---------- recursos ---------- */
+.features { display: grid; gap: 16px; grid-template-columns: 1fr; list-style: none; padding: 0; margin: 0; }
+.feature { display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: start; padding: 22px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); }
+.feature .ico { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: linear-gradient(145deg, var(--a, var(--violet)), var(--b, #5a35d8)); box-shadow: inset 0 -3px 0 rgba(0,0,0,.2); }
+.feature .ico svg { width: 28px; height: 28px; }
+.feature h3 { font-size: 21px; margin-bottom: 4px; }
+.feature p { color: var(--soft); font-size: 16px; }
+@media (min-width: 700px) { .features { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1040px) { .features { grid-template-columns: repeat(3, 1fr); } }
+
+/* ---------- final especial ---------- */
+.ending { overflow: hidden; background: radial-gradient(80% 60% at 50% 0%, rgba(255,154,46,.35), transparent 70%), radial-gradient(60% 50% at 100% 100%, rgba(255,95,168,.25), transparent 70%), linear-gradient(180deg, #1a0f46, #24104f); }
+.ending-grid { display: grid; gap: 48px; align-items: center; }
+.ending-copy { display: grid; gap: 18px; }
+.checks { list-style: none; padding: 0; margin: 6px 0 0; display: grid; gap: 12px; }
+.checks li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: start; color: var(--soft); }
+.checks li strong { color: #fff; }
+.checks li::before { content: ""; width: 30px; height: 30px; border-radius: 9px; background: var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.2 4.2L19 7' fill='none' stroke='%232a1600' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 20px no-repeat; }
+.shots { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-items: center; max-width: 560px; margin-inline: auto; width: 100%; }
+.shot { border-radius: 20px; overflow: hidden; box-shadow: 0 24px 50px rgba(0,0,0,.45); border: 3px solid rgba(255,255,255,.14); aspect-ratio: 720 / 1122; background: #f7b26a; }
+.shot img { width: 100%; height: 100%; object-fit: cover; }
+.shot:nth-child(2) { transform: translateY(-24px) scale(1.08); border-color: var(--gold); z-index: 1; }
+@media (min-width: 960px) { .ending-grid { grid-template-columns: 1fr 1fr; } }
+
+.ach { margin-top: clamp(56px, 8vw, 96px); padding: clamp(24px, 4vw, 40px); border-radius: 28px; background: rgba(255,255,255,.05); border: 1px solid var(--line); }
+.ach-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; margin-bottom: 24px; }
+.ach-head h3 { font-size: clamp(26px, 4vw, 36px); }
+.ach-head p { color: var(--soft); max-width: 460px; }
+.ach ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+@media (min-width: 600px) { .ach ul { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; } }
+.ach li { display: flex; align-items: center; gap: 8px; padding: 9px 10px; min-height: 52px; border-radius: 14px; background: rgba(13,9,48,.6); border: 1px solid rgba(255,255,255,.08); font-weight: 800; font-size: 13px; line-height: 1.25; }
+@media (min-width: 600px) { .ach li { font-size: 14px; } }
+.ach li::before { content: ""; flex: none; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff6c9, var(--gold) 45%, var(--gold2)); box-shadow: inset 0 -2px 0 rgba(0,0,0,.2); }
+.ach li.legend { background: linear-gradient(90deg, rgba(255,201,58,.25), rgba(255,95,168,.2)); border-color: rgba(255,201,58,.5); }
+
+/* ---------- pacote ---------- */
+.pack { display: grid; gap: 32px; align-items: center; padding: clamp(28px, 5vw, 56px); border-radius: 32px; position: relative; overflow: hidden;
+  background: radial-gradient(70% 90% at 100% 0%, rgba(255,201,58,.35), transparent 60%), linear-gradient(135deg, #2b1a78, #4a1f8f 55%, #7a2a8c); border: 1px solid rgba(255,255,255,.16); box-shadow: 0 40px 80px rgba(0,0,0,.35); }
+.pack .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pack .price strong { font: 400 clamp(56px, 9vw, 80px)/1 var(--display); white-space: nowrap; }
+.pack .price span { color: var(--soft); font-weight: 800; }
+.pack-items { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.pack-items li { display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: center; padding: 14px 16px; border-radius: 18px; background: rgba(13,9,48,.45); border: 1px solid rgba(255,255,255,.12); }
+.pack-items .ico { width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; font-size: 0; }
+.pack-items .ico svg { width: 30px; height: 30px; }
+.pack-items strong { display: block; font-size: 18px; }
+.pack-items span { color: var(--soft); font-size: 15px; }
+.pack .note { color: var(--soft); font-size: 15px; }
+@media (min-width: 900px) { .pack { grid-template-columns: 1fr 1fr; } }
+
+/* ---------- FAQ ---------- */
+.faq { max-width: 820px; margin-inline: auto; display: grid; gap: 12px; }
+.faq details { border-radius: 18px; background: var(--card); border: 1px solid var(--line); }
+.faq summary { cursor: pointer; list-style: none; padding: 20px 56px 20px 22px; font-weight: 900; font-size: 18px; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ""; position: absolute; right: 22px; top: 50%; width: 12px; height: 12px; border-right: 3px solid var(--gold); border-bottom: 3px solid var(--gold); transform: translateY(-70%) rotate(45deg); transition: transform .25s; }
+.faq details[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
+.faq details p { padding: 0 22px 22px; color: var(--soft); }
+
+/* ---------- CTA final ---------- */
+.final-cta { text-align: center; overflow: hidden; background: radial-gradient(60% 80% at 50% 100%, rgba(56,189,255,.35), transparent 70%), linear-gradient(180deg, var(--bg), #1a1060); }
+.final-cta .wrap { display: grid; gap: 22px; justify-items: center; }
+.final-cta img.logo { width: min(64vw, 300px); height: auto; filter: drop-shadow(0 12px 26px rgba(0,0,0,.4)); }
+
+/* ---------- rodapé ---------- */
+footer { padding: 48px 0 calc(110px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: #090624; color: var(--muted); font-size: 15px; }
+footer .wrap { display: grid; gap: 22px; }
+.foot-top { display: flex; flex-wrap: wrap; gap: 18px 40px; justify-content: space-between; align-items: center; }
+.foot-brand { font: 400 26px var(--display); color: #fff; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 10px 24px; list-style: none; margin: 0; padding: 0; }
+.foot-links a { color: var(--soft); text-decoration: none; font-weight: 700; }
+.foot-links a:hover { color: #fff; text-decoration: underline; }
+.legal { font-size: 13px; line-height: 1.6; }
+@media (min-width: 960px) { footer { padding-bottom: 48px; } }
+
+/* ---------- CTA fixa no celular ---------- */
+.sticky-cta { position: fixed; z-index: 60; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 12px; border-radius: 20px; background: rgba(18,12,58,.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 18px 40px rgba(0,0,0,.5); transform: translateY(140%); transition: transform .35s ease; }
+.sticky-cta.show { transform: none; }
+.sticky-cta img { width: 44px; height: 44px; border-radius: 12px; }
+.sticky-cta .txt { flex: 1; line-height: 1.2; min-width: 0; }
+.sticky-cta .txt strong { display: block; font: 400 19px var(--display); }
+.sticky-cta .txt span { color: var(--soft); font-size: 13px; font-weight: 700; }
+.sticky-cta .pill { margin: 0; padding: 12px 18px; }
+@media (min-width: 960px) { .sticky-cta { display: none; } }
+
+/* ---------- trailer ---------- */
+dialog.trailer { padding: 0; border: 0; background: transparent; max-width: none; max-height: none; width: 100%; height: 100%; }
+dialog.trailer::backdrop { background: rgba(5,3,20,.88); backdrop-filter: blur(6px); }
+dialog.trailer .box { position: absolute; inset: 0; display: grid; place-items: center; padding: 56px 16px 16px; }
+dialog.trailer video { width: min(100%, 47vh, 428px); height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 22px; background: #000; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+dialog.trailer .close { position: absolute; top: 14px; right: 14px; width: 46px; height: 46px; border-radius: 50%; border: 0; background: #fff; color: #1a1040; font: 900 26px/1 var(--body); cursor: pointer; }
+
+/* ---------- animações ---------- */
+.js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
+.js .reveal.d1 { transition-delay: .08s; } .js .reveal.d2 { transition-delay: .16s; } .js .reveal.d3 { transition-delay: .24s; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top" id="topo">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Blockscend, voltar ao início"><img src="img/logo-linha.webp" alt="Blockscend" width="400" height="63"></a>
+    <nav aria-label="Seções da página">
+      <a href="#modos">Modos</a>
+      <a href="#mundos">Mundos</a>
+      <a href="#final">Final especial</a>
+      <a href="#pacote">Pacote Completo</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="pill" href="https://play.google.com/store/apps/details?id=com.navesgames.blockyrun" data-cta="topo">Baixar grátis</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="titulo">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="floor" aria-hidden="true"></div>
+  <svg class="cube c1" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 92 28 50 50 8 28Z" fill="#a8f5d4"/><path d="M8 28 50 50v44L8 72Z" fill="#5fd9a8"/><path d="M92 28 50 50v44l42-22Z" fill="#3cb98a"/></svg>
+  <svg class="cube c2" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 92 28 50 50 8 28Z" fill="#ffe08a"/><path d="M8 28 50 50v44L8 72Z" fill="#ffc93a"/><path d="M92 28 50 50v44l42-22Z" fill="#e89b1c"/></svg>
+  <svg class="cube c3" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 92 28 50 50 8 28Z" fill="#ffc6e0"/><path d="M8 28 50 50v44L8 72Z" fill="#ff8fc0"/><path d="M92 28 50 50v44l42-22Z" fill="#e2639d"/></svg>
+  <svg class="cube c4" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 92 28 50 50 8 28Z" fill="#bfe9ff"/><path d="M8 28 50 50v44L8 72Z" fill="#6cc8ff"/><path d="M92 28 50 50v44l42-22Z" fill="#2f97e0"/></svg>
+  <svg class="cube c5" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 92 28 50 50 8 28Z" fill="#d7c6ff"/><path d="M8 28 50 50v44L8 72Z" fill="#a483ff"/><path d="M92 28 50 50v44l42-22Z" fill="#7a55e6"/></svg>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <img class="hero-logo" src="img/logo.webp" alt="Blockscend" width="560" height="334" fetchpriority="high">
+      <h1><span class="grad">Você chega</span><br><span class="grad-sky">ao topo?</span></h1>
+      <p class="lead">Pule, corra e escale torres de blocos flutuando no céu. Enfrente chefes, junte estrelas e desafie seus amigos online.</p>
+      <ul class="chips" aria-label="Destaques">
+        <li>Grátis</li><li>50 fases</li><li>7 mundos</li><li>Online com até 4</li>
+      </ul>
+      <div class="cta-row">
+        <a class="badge" href="https://play.google.com/store/apps/details?id=com.navesgames.blockyrun" data-cta="hero" aria-label="Disponível no Google Play: baixar o Blockscend">
+          <svg viewBox="0 0 270 80" aria-hidden="true" focusable="false"><use href="#gp-badge"/></svg>
+        </a>
+        <button class="ghost" type="button" data-trailer><span class="play" aria-hidden="true"></span>Ver trailer com som</button>
+      </div>
+      <p class="free-note">Para Android. Grátis, com compra opcional.</p>
+    </div>
+    <div class="phone-stage reveal">
+      <div class="phone">
+        <div class="screen">
+          <video class="autoplay" src="midia/hero_loop.mp4" poster="img/hero-poster.webp" muted loop playsinline autoplay preload="metadata" aria-label="Trecho do trailer do Blockscend mostrando o personagem pulando entre plataformas de blocos"></video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<section class="facts" aria-label="O jogo em números">
+  <ul class="wrap">
+    <li class="reveal"><strong class="grad">50</strong><span>fases</span></li>
+    <li class="reveal d1"><strong class="grad-sky">7</strong><span>mundos temáticos</span></li>
+    <li class="reveal d2"><strong class="grad">4</strong><span>jogadores online</span></li>
+    <li class="reveal d3"><strong class="grad-sky">16</strong><span>conquistas</span></li>
+  </ul>
+</section>
+
+<!-- MODOS -->
+<section class="sec" id="modos" aria-labelledby="modos-t">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Modos de jogo</span>
+      <h2 id="modos-t">Sozinho, contra os amigos <span class="grad">ou preso a eles</span></h2>
+      <p class="lead">Três jeitos de subir. Todos com o mesmo desafio: não cair.</p>
+    </div>
+    <div class="modes">
+      <article class="mode reveal">
+        <div class="media">
+          <span class="tag t-gold">Aventura</span>
+          <video class="lazyplay" data-src="midia/modo_aventura.mp4" poster="img/modo-aventura.webp" muted loop playsinline preload="none" aria-label="Personagem correndo e pulando entre blocos no modo Aventura"></video>
+        </div>
+        <div class="body">
+          <h3>Aventura</h3>
+          <p>50 fases em 7 mundos, com chefes, blocos que desmoronam, lava e segredos escondidos. Ganhe até 3 estrelas em cada fase e colete moedas pelo caminho.</p>
+        </div>
+      </article>
+      <article class="mode reveal d1">
+        <div class="media">
+          <span class="tag t-sky">Online</span>
+          <video class="lazyplay" data-src="midia/modo_online.mp4" poster="img/modo-online.webp" muted loop playsinline preload="none" aria-label="Quatro jogadores correndo juntos numa corrida online"></video>
+        </div>
+        <div class="body">
+          <h3>Corrida com amigos</h3>
+          <p>Corra ao vivo com até 4 amigos. Escolha seu nome de jogador, compartilhe seu código de amigo e veja quem chega primeiro ao topo.</p>
+        </div>
+      </article>
+      <article class="mode reveal d2">
+        <div class="media">
+          <span class="tag t-pink">Acorrentado</span>
+          <video class="lazyplay" data-src="midia/modo_acorrentado.mp4" poster="img/modo-acorrentado.webp" muted loop playsinline preload="none" aria-label="Dois jogadores presos por uma corrente andando juntos"></video>
+        </div>
+        <div class="body">
+          <h3>Modo acorrentado</h3>
+          <p>Você e um amigo presos pela mesma corrente, com física de verdade. Se um escorrega, o outro segura. Combine cada pulo ou caiam juntos.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MUNDOS -->
+<section class="sec worlds-sec" id="mundos" aria-labelledby="mundos-t">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">7 mundos</span>
+      <h2 id="mundos-t">Cada mundo, <span class="grad-sky">um céu diferente</span></h2>
+      <p class="lead">Do algodão-doce dos blocos pastel ao calor da forja de energia. E fases de chefe esperando pelo caminho.</p>
+    </div>
+    <ul class="worlds" aria-label="Galeria dos mundos">
+      <li class="world reveal" style="--w:#ffb3d6"><img src="img/mundos/1-pastel.webp" srcset="img/mundos/1-pastel-480.webp 480w, img/mundos/1-pastel.webp 960w" sizes="(min-width: 900px) 50vw, 82vw" alt="Mundo Brinquedo Pastel: ilhas de blocos rosa e verde-menta sobre nuvens" width="960" height="540" loading="lazy" decoding="async"><div class="cap"><span class="num">Mundo 1 · Fases 1 a 8</span><h3>Brinquedo Pastel</h3></div></li>
+      <li class="world reveal d1" style="--w:#9fd8ff"><img src="img/mundos/2-cristal.webp" srcset="img/mundos/2-cristal-480.webp 480w, img/mundos/2-cristal.webp 960w" sizes="(min-width: 900px) 50vw, 82vw" alt="Mundo Holograma Cristal: plataformas de cristal azul sobre um mar de nuvens" width="960" height="540" loading="lazy" decoding="async"><div class="cap"><span class="num">Mundo 2 · Fases 9 a 15</span><h3>Holograma Cristal</h3></div></li>
+      <li class="world reveal" style="--w:#6ff0c0"><img src="img/mundos/3-selva.webp" srcset="img/mundos/3-selva-480.webp 480w, img/mundos/3-selva.webp 960w" sizes="(min-width: 900px) 33vw, 82vw" alt="Mundo Selva Bioluminescente: blocos verdes brilhantes e árvores sobre água luminosa" width="960" height="540" loading="lazy" decoding="async"><div class="cap"><span class="num">Mundo 3 · Fases 16 a 22</span><h3>Selva Bioluminescente</h3></div></li>
+      <li class="world reveal d1" style="--w:#ffc98a"><img src="img/mundos/4-dourada.webp" srcset="img/mundos/4-dourada-480.webp 480w, img/mundos/4-dourada.webp 960w" sizes="(min-width: 900px) 33vw, 82vw" alt="Mundo Hora Dourada: plataformas de grama e madeira sob o céu do pôr do sol" width="960" height="540" loading="lazy" decoding="async"><div class="cap"><span class="num">Mundo 4 · Fases 23 a 29</span><h3>Hora Dourada</h3></div></li>
+      <li class="world reveal d2" style="--w:#c9d6ff"><img src="img/mundos/5-orbital.webp" srcset="img/mundos/5-orbital-480.webp 480w, img/mundos/5-orbital.webp 960w" sizes="(min-width: 900px) 33vw, 82vw" alt="Mundo Estação Orbital: blocos brancos flutuando no espaço estrelado" width="960" height="540" loading="lazy" decoding="async"><div class="cap"><span class="num">Mundo 5 · Fases 30 a 36</span><h3>Estação Orbital</h3></div></li>
+      <li class="world reveal" style="--w:#e08bff"><img src="img/mundos/6-cyber.webp" srcset="img/mundos/6-cyber-480.webp 480w, img/mundos/6-cyber.webp 960w" sizes="(min-width: 900px) 50vw, 82vw" alt="Mundo Cyberpunk Chuva: blocos roxos sobre uma grade neon" width="960" height="540" loading="lazy" decoding="async"><div class="cap"><span class="num">Mundo 6 · Fases 37 a 43</span><h3>Cyberpunk Chuva</h3></div></li>
+      <li class="world reveal d1" style="--w:#ffa06a"><img src="img/mundos/7-forja.webp" srcset="img/mundos/7-forja-480.webp 480w, img/mundos/7-forja.webp 960w" sizes="(min-width: 900px) 58vw, 82vw" alt="Mundo Forja de Energia: caminho de blocos sobre um mar de lava incandescente" width="960" height="540" loading="lazy" decoding="async"><div class="cap"><span class="num">Mundo 7 · Fases 44 a 50</span><h3>Forja de Energia</h3><small>O último desafio antes do topo</small></div></li>
+    </ul>
+    <p class="swipe-hint" aria-hidden="true">Arraste para o lado para ver todos os mundos</p>
+  </div>
+</section>
+
+<!-- RECURSOS -->
+<section class="sec" id="recursos" aria-labelledby="recursos-t">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Sempre tem algo novo</span>
+      <h2 id="recursos-t">Motivo para voltar <span class="grad">todo dia</span></h2>
+    </div>
+    <ul class="features">
+      <li class="feature reveal" style="--a:#ff7a59;--b:#d9374f"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M6 20V9l3 3 3-6 3 6 3-3v11"/></svg></span><div><h3>Fases de chefe</h3><p>Subidas mais longas e difíceis espalhadas pelos mundos. Vença o chefe para seguir em frente.</p></div></li>
+      <li class="feature reveal d1" style="--a:#ffd35a;--b:#f09a1c"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span><div><h3>Estrelas e moedas</h3><p>Até 3 estrelas por fase. Use as moedas na loja para trocar o visual do seu personagem.</p></div></li>
+      <li class="feature reveal d2" style="--a:#46e0a6;--b:#159a78"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></span><div><h3>Missões e sequência diária</h3><p>Missões novas para cumprir e recompensas por jogar dias seguidos. Não deixe a sequência quebrar.</p></div></li>
+      <li class="feature reveal" style="--a:#4cc6ff;--b:#1f74e0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M17 7.5v6M14 10.5h6"/></svg></span><div><h3>Código de amigo</h3><p>Cada jogador tem um código próprio. Mande para a turma, adicione os amigos e chame todo mundo para a sala.</p></div></li>
+      <li class="feature reveal d1" style="--a:#a07bff;--b:#6a3fe0"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></svg></span><div><h3>Em 10 idiomas</h3><p>Português, inglês, espanhol, francês, alemão, russo, chinês, japonês, coreano e indonésio.</p></div></li>
+      <li class="feature reveal d2" style="--a:#ff6fb1;--b:#c9327e"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7M10 17h4"/></svg></span><div><h3>Google Play Games</h3><p>16 conquistas para desbloquear na sua conta do Google Play Games.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FINAL ESPECIAL -->
+<section class="sec ending" id="final" aria-labelledby="final-t">
+  <div class="wrap">
+    <div class="ending-grid">
+      <div class="ending-copy reveal">
+        <span class="eyebrow">Para quem zera</span>
+        <h2 id="final-t">Chegou ao topo? <span class="grad">Vira lenda.</span></h2>
+        <p class="lead">Vencer as 50 fases não termina com uma tela qualquer. Tem comemoração de verdade esperando lá em cima.</p>
+        <ul class="checks">
+          <li><span><strong>Festa no topo</strong> com todos os personagens comemorando a sua chegada.</span></li>
+          <li><span><strong>Música própria</strong>, feita só para o final do jogo.</span></li>
+          <li><span><strong>Coroa e capa de Lenda</strong>, exclusivas de quem zera. Não dá para comprar.</span></li>
+          <li><span><strong>Resumo da sua jornada</strong>, com tempo, estrelas e chefes vencidos.</span></li>
+        </ul>
+      </div>
+      <div class="shots reveal d1" role="group" aria-label="Telas do final especial">
+        <div class="shot"><img src="img/final-zerou.webp" alt="Tela Você zerou o Blockscend com o personagem num pódio" width="432" height="673" loading="lazy" decoding="async"></div>
+        <div class="shot"><img src="img/final-coroa.webp" alt="Personagem com a coroa de Lenda do Blockscend sendo celebrado" width="432" height="673" loading="lazy" decoding="async"></div>
+        <div class="shot"><img src="img/final-lenda.webp" alt="Painel Lenda do Blockscend com a recompensa exclusiva da coroa" width="432" height="673" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+
+    <div class="ach reveal" role="group" aria-labelledby="ach-t">
+      <div class="ach-head">
+        <h3 id="ach-t"><span class="grad">16 conquistas</span> no Google Play Games</h3>
+        <p>Da primeira subida até a coroa de Lenda. Quantas você consegue?</p>
+      </div>
+      <ul>
+        <li>Primeiro topo</li><li>Senhor das Ilhas</li><li>Pés de lava</li><li>Primeiro chefe vencido</li>
+        <li>Caçador de chefes</li><li>Colecionador (60 estrelas)</li><li>Coleção completa (150 estrelas)</li><li>Caçador de segredos</li>
+        <li>1.000 moedas</li><li>Esmagador (50 inimigos)</li><li>Andar 50 na Torre</li><li>10 partidas online</li>
+        <li>7 dias seguidos</li><li>30 dias seguidos</li><li>Lenda do topo (50 fases)</li><li class="legend">Lenda do Blockscend</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PACOTE COMPLETO -->
+<section class="sec" id="pacote" aria-labelledby="pacote-t">
+  <div class="wrap">
+    <div class="pack reveal">
+      <div style="display:grid;gap:16px">
+        <span class="eyebrow">Compra opcional</span>
+        <h2 id="pacote-t">Pacote Completo</h2>
+        <div class="price"><strong class="grad">R$ 9,90</strong><span>pagamento único</span></div>
+        <p class="note">O jogo inteiro é grátis, com as 50 fases liberadas. O Pacote Completo é para quem quer jogar sem anúncios e ainda ganhar um reforço.</p>
+      </div>
+      <ul class="pack-items">
+        <li><span class="ico" style="background:linear-gradient(145deg,#4cc6ff,#1f74e0)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 4l16 16"/></svg></span><div><strong>Sem anúncios</strong><span>Jogue direto, sem interrupções.</span></div></li>
+        <li><span class="ico" style="background:linear-gradient(145deg,#ffd35a,#f09a1c)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M9.5 9.5h4a1.8 1.8 0 0 1 0 3.5h-3a1.8 1.8 0 0 0 0 3.5h4" stroke-linecap="round"/></svg></span><div><strong>5.000 moedas</strong><span>Para gastar na loja do jogo.</span></div></li>
+        <li><span class="ico" style="background:linear-gradient(145deg,#ff6fb1,#a03fe0)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><path d="M8.5 3.5 4 6l1.5 4.5L7 10v10.5h10V10l1.5.5L20 6l-4.5-2.5c-.6 1.6-2 2.5-3.5 2.5S9.1 5.1 8.5 3.5z"/></svg></span><div><strong>Roupa exclusiva</strong><span>Só quem tem o pacote pode usar.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq" aria-labelledby="faq-t" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Dúvidas</span>
+      <h2 id="faq-t">Perguntas frequentes</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>O Blockscend é grátis?</summary><p>Sim. Você baixa grátis na Google Play e joga as 50 fases sem pagar nada. Existe uma compra opcional, o Pacote Completo (R$ 9,90), que remove os anúncios e dá 5.000 moedas e uma roupa exclusiva.</p></details>
+      <details class="reveal"><summary>Em quais aparelhos funciona?</summary><p>Em celulares e tablets Android, pela Google Play.</p></details>
+      <details class="reveal"><summary>Como jogo com meus amigos?</summary><p>Abra o modo Online, escolha seu nome de jogador e compartilhe seu código de amigo. Vocês podem correr juntos em até 4 pessoas ou jogar em dupla no modo acorrentado. O modo online precisa de conexão com a internet.</p></details>
+      <details class="reveal"><summary>O que é o modo acorrentado?</summary><p>É um modo em dupla em que os dois jogadores ficam presos por uma corrente com física. Se um cai, o outro sente o puxão e pode segurar o parceiro. Só dá para subir trabalhando em equipe.</p></details>
+      <details class="reveal"><summary>Qual é a classificação indicativa?</summary><p>No Brasil, 14 anos, por causa das compras dentro do jogo. Em outros países, a classificação é Livre.</p></details>
+      <details class="reveal"><summary>Crianças podem jogar?</summary><p>Sim! O Blockscend é para todas as idades. Para quem tem menos de 13 anos, o jogo entra no modo criança: apelido sorteado no online (sem nome de verdade), só anúncios adequados para crianças e aviso para chamar um adulto antes de qualquer compra. Com o Google Family Link, os pais também aprovam as compras.</p></details>
+      <details class="reveal"><summary>Encontrei um problema. Como falo com vocês?</summary><p>Mande um e-mail para <a href="mailto:xandytiradao@gmail.com">xandytiradao@gmail.com</a> contando o que aconteceu e o modelo do seu celular.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="sec final-cta" aria-labelledby="cta-t">
+  <div class="wrap">
+    <img class="logo reveal" src="img/logo.webp" alt="" width="560" height="334" loading="lazy">
+    <h2 id="cta-t" class="reveal">A torre está esperando.</h2>
+    <p class="lead reveal">Baixe agora e descubra até onde você consegue subir.</p>
+    <a class="badge big reveal" href="https://play.google.com/store/apps/details?id=com.navesgames.blockyrun" data-cta="final" aria-label="Disponível no Google Play: baixar o Blockscend">
+      <svg viewBox="0 0 270 80" aria-hidden="true" focusable="false"><use href="#gp-badge"/></svg>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">Naves Games</div>
+        <p>Jogos feitos com carinho para jogar sozinho ou com os amigos.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="https://play.google.com/store/apps/details?id=com.navesgames.blockyrun">Blockscend na Google Play</a></li>
+        <li><a href="privacidade.html">Política de privacidade</a></li>
+        <li><a href="mailto:xandytiradao@gmail.com">xandytiradao@gmail.com</a></li>
+      </ul>
+    </div>
+    <p class="legal">© 2026 Naves Games. Blockscend é um jogo da Naves Games. Google Play e o logotipo do Google Play são marcas da Google LLC.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="sticky" aria-hidden="true">
+  <img src="img/icon-192.png" alt="" width="44" height="44" loading="lazy">
+  <div class="txt"><strong>Blockscend</strong><span>Grátis na Google Play</span></div>
+  <a class="pill" href="https://play.google.com/store/apps/details?id=com.navesgames.blockyrun" data-cta="fixo" tabindex="-1">Baixar</a>
+</div>
+
+<dialog class="trailer" id="trailer" aria-label="Trailer do Blockscend">
+  <div class="box">
+    <button class="close" type="button" aria-label="Fechar trailer">×</button>
+    <video controls playsinline preload="none" poster="img/hero-poster.webp" data-src="midia/trailer_720.mp4"></video>
+  </div>
+</dialog>
+
+<!-- Selo "Disponível no Google Play" (recriado em SVG a partir do selo oficial) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gpB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00a0ff"/><stop offset="1" stop-color="#00e3ff"/></linearGradient>
+    <linearGradient id="gpG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#32a071"/><stop offset="1" stop-color="#00f076"/></linearGradient>
+    <linearGradient id="gpY" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe000"/><stop offset="1" stop-color="#ff9c00"/></linearGradient>
+    <linearGradient id="gpR" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3a44"/><stop offset="1" stop-color="#c31162"/></linearGradient>
+    <symbol id="gp-badge" viewBox="0 0 270 80">
+      <rect x="1" y="1" width="268" height="78" rx="13" fill="#000" stroke="#a6a6a6" stroke-width="2"/>
+      <g transform="translate(22 17)">
+        <path d="M1.4 1.2C.9 1.8.6 2.7.6 3.8v38.4c0 1.1.3 2 .8 2.6L23 23z" fill="url(#gpB)"/>
+        <path d="M30.2 30.2 23 23 1.4 44.8c.8.8 2.1.9 3.6.1z" fill="url(#gpR)"/>
+        <path d="M30.2 15.8 5 1.1C3.5.3 2.2.4 1.4 1.2L23 23z" fill="url(#gpG)"/>
+        <path d="M38.8 20.6 30.2 15.8 23 23l7.2 7.2 8.6-4.9c2.4-1.4 2.4-3.6 0-4.7z" fill="url(#gpY)"/>
+      </g>
+      <text x="76" y="31" fill="#fff" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="13" font-weight="500" letter-spacing=".6" textLength="112" lengthAdjust="spacingAndGlyphs">DISPONÍVEL NO</text>
+      <text x="75" y="61" fill="#fff" font-family="'Product Sans', Roboto, Arial, Helvetica, sans-serif" font-size="30" font-weight="500" textLength="172" lengthAdjust="spacingAndGlyphs">Google Play</text>
+    </symbol>
+  </defs>
+</svg>
+
+<script>
+(function () {
+  var d = document, root = d.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // barra superior sólida ao rolar e CTA fixa no celular
+  var top = d.getElementById('topo'), sticky = d.getElementById('sticky'), hero = d.getElementById('inicio');
+  function onScroll() {
+    var y = window.scrollY || 0;
+    top.classList.toggle('solid', y > 20);
+    var show = y > hero.offsetHeight * 0.7;
+    sticky.classList.toggle('show', show);
+    sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
+    sticky.querySelector('a').tabIndex = show ? 0 : -1;
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // vídeos: o do topo para se o usuário pedir menos movimento; os outros só carregam quando aparecem
+  var heroVid = d.querySelector('video.autoplay');
+  if (reduce && heroVid) { heroVid.removeAttribute('autoplay'); heroVid.pause(); heroVid.controls = true; }
+
+  var lazy = [].slice.call(d.querySelectorAll('video.lazyplay'));
+  if (reduce) { lazy.forEach(function (v) { v.controls = true; v.src = v.dataset.src; }); }
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    d.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+    if (!reduce) {
+      var vo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting) {
+            if (!v.src && v.dataset.src) v.src = v.dataset.src;
+            var p = v.play(); if (p && p.catch) p.catch(function () {});
+          } else if (!v.paused) { v.pause(); }
+        });
+      }, { threshold: 0.35 });
+      lazy.forEach(function (v) { vo.observe(v); });
+      if (heroVid) vo.observe(heroVid);
+    }
+  } else {
+    d.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+    lazy.forEach(function (v) { v.src = v.dataset.src; v.controls = true; });
+  }
+
+  // trailer com som
+  var dlg = d.getElementById('trailer'), tv = dlg.querySelector('video');
+  function openTrailer() {
+    if (!tv.src) tv.src = tv.dataset.src;
+    if (dlg.showModal) dlg.showModal(); else { window.location.href = tv.dataset.src; return; }
+    var p = tv.play(); if (p && p.catch) p.catch(function () {});
+  }
+  d.querySelectorAll('[data-trailer]').forEach(function (b) { b.addEventListener('click', openTrailer); });
+  dlg.querySelector('.close').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.classList.contains('box')) dlg.close(); });
+  dlg.addEventListener('close', function () { tv.pause(); });
+})();
+</script>
+</body>
+</html>
