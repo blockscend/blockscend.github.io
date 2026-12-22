@@ -22,8 +22,17 @@
     "media/dia03_8.jpg"
    ],
    "origem": "imagens dos mundos"
+  },
+  {
+   "data": "2026-12-22",
+   "post": "n01",
+   "arquivos": [
+    "media2/n01.mp4"
+   ],
+   "origem": "gameplay_novo (Mundo 7 Forja)",
+   "legenda": "Só 1% passa dessa fase 🔥"
   }
  ],
- "ultimo_tipo": "carrossel",
- "ultimo_video_inedito": "2026-12-19"
+ "ultimo_tipo": "video",
+ "ultimo_video_inedito": "2026-12-22"
 }

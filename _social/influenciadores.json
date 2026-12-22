@@ -1,1 +1,43 @@
-{"contatados": [], "aceitaram": []}
+{
+ "contatados": [],
+ "aceitaram": [],
+ "descartados": [
+  {
+   "ig": "_jogosmobile",
+   "motivo": "86 mil, mas divulga site de APK modificado",
+   "data": "2026-12-22"
+  },
+  {
+   "ig": "rdgameplay_",
+   "motivo": "159 mil (acima de 100 mil)",
+   "data": "2026-12-22"
+  },
+  {
+   "ig": "igames_mobile",
+   "motivo": "1,1 mi (acima de 100 mil)",
+   "data": "2026-12-22"
+  },
+  {
+   "ig": "vrjogosandroid",
+   "motivo": "6,4 mil seguidores mas segue 15 mil (perfil de troca de follow)",
+   "data": "2026-12-22"
+  }
+ ],
+ "comentarios_feitos": [
+  {
+   "data": "2026-12-22",
+   "rede": "tiktok",
+   "video": "https://www.tiktok.com/@jutape.studios/video/7721116936930725121"
+  },
+  {
+   "data": "2026-12-22",
+   "rede": "tiktok",
+   "video": "https://www.tiktok.com/@nagamatsu__/video/7717884084994837768"
+  },
+  {
+   "data": "2026-12-22",
+   "rede": "tiktok",
+   "video": "https://www.tiktok.com/@fossigames/video/7676854728264879367"
+  }
+ ]
+}
