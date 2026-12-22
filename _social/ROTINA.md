@@ -19,3 +19,6 @@
 ## Fila prioritária (22/12)
 - Publicar PRIMEIRO os posts de _social/posts2.json (n01 a n14, gameplay novo gravado do jogo), em ordem, pulando os já publicados (registrar em publicados.json com "id"). Eles já alternam vídeo e imagem. Só depois voltar ao banco antigo (posts.json), evitando o que repete trechos.
 - Gameplay novo pode ser gravado de novo com _social/tools/capture_social.gd + render_all.sh (Godot Movie Maker em xvfb, projeto em /home/claude/agents/integrado; trocar a janela para 720x1280 numa cópia).
+
+## Curtidas (22/12)
+- Por dia, de 20 a 30 curtidas espalhadas (com pausas de alguns segundos entre elas) em posts e comentários recentes de jogos mobile/indie brasileiros, nas duas redes. Nunca mais que 30 por dia. Nada de comentar "baixe meu jogo", nada de link em comentário.
