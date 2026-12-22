@@ -1,0 +1,165 @@
+[
+  {
+    "id": "n01",
+    "tipo": "video",
+    "arquivos": [
+      "media2/n01.mp4"
+    ],
+    "legenda": "Só 1% passa dessa fase 🔥\nMundo 7, Forja: um pulo errado e é lava. Você passaria de primeira?\nManda pra aquele amigo que diz que zera tudo.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #so1porcento #ragegame #jogomobile #desafiogamer #jogosandroid",
+    "capa": "SÓ 1% PASSA DESSA FASE",
+    "tema": "Só 1% passa dessa fase (Mundo 7, Forja)",
+    "origem": "gameplay_novo"
+  },
+  {
+    "id": "n02",
+    "tipo": "foto",
+    "arquivos": [
+      "media2/n02.jpg"
+    ],
+    "legenda": "O mês do seu aniversário diz qual é o seu mundo 🎂\nJulho caiu na Forja, o mundo mais raro (e mais difícil).\nSalva e manda pro amigo descobrir o dele.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #mesdoaniversario #qualeoseu #jogosmobile #gamerbr #voxelart #signosgamer",
+    "capa": "SEU MÊS = SEU MUNDO",
+    "tema": "Mês do aniversário diz seu mundo (enquete visual)",
+    "origem": "arte"
+  },
+  {
+    "id": "n03",
+    "tipo": "video",
+    "arquivos": [
+      "media2/n03.mp4"
+    ],
+    "legenda": "POV: seu primeiro pulo no Mundo Cyber 💜\nE aí você olha pra cima e percebe que a torre não acaba nunca.\nManda pra quem ainda está no Mundo 1.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #pov #povgamer #cyberpunk #neon #jogoindie #gameplaymobile",
+    "capa": "POV: PRIMEIRO PULO NO CYBER",
+    "tema": "POV primeiro pulo no Mundo Cyber + torre sem fim",
+    "origem": "gameplay_novo"
+  },
+  {
+    "id": "n04",
+    "tipo": "carrossel",
+    "arquivos": [
+      "media2/n04_1.jpg",
+      "media2/n04_2.jpg",
+      "media2/n04_3.jpg",
+      "media2/n04_4.jpg"
+    ],
+    "legenda": "Expectativa vs realidade jogando Blockscend 😅\nArrasta pro lado e vê se você já passou por isso.\nManda pra quem é exatamente assim.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #expectativavsrealidade #memegamer #humorgamer #memesdejogos #jogomobile",
+    "capa": "EXPECTATIVA VS REALIDADE",
+    "tema": "Meme expectativa vs realidade (3 situações)",
+    "origem": "arte"
+  },
+  {
+    "id": "n05",
+    "tipo": "video",
+    "arquivos": [
+      "media2/n05.mp4"
+    ],
+    "legenda": "Ranking dos mundos mais difíceis do Blockscend 🏆\nDo Pastel (de boa) até a Forja (boa sorte).\nConcorda com o #1? Salva pra conferir quando chegar lá.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #ranking #top7 #mundos #gamesbrasil #jogosdeplataforma #android",
+    "capa": "RANKING: MUNDOS MAIS DIFÍCEIS",
+    "tema": "Ranking dos 7 mundos do mais fácil ao mais difícil",
+    "origem": "gameplay_novo"
+  },
+  {
+    "id": "n06",
+    "tipo": "foto",
+    "arquivos": [
+      "media2/n06.jpg"
+    ],
+    "legenda": "Bastidores de um jogo indie brasileiro 🛠️🇧🇷\nOs vídeos que você vê aqui são gravados dentro do próprio jogo, com a câmera programada em código no Godot.\nApoia o indie BR: salva e manda pra um amigo dev.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #gamedev #indiedev #godotengine #devbrasil #bastidores #indiegamebr",
+    "capa": "BASTIDORES",
+    "tema": "Bastidores: câmera dos vídeos feita em código (Godot)",
+    "origem": "arte"
+  },
+  {
+    "id": "n07",
+    "tipo": "video",
+    "arquivos": [
+      "media2/n07.mp4"
+    ],
+    "legenda": "Espera ele errar o pulo... 👀\n(spoiler: é um loop perfeito, ele nunca erra)\nQuantas voltas você assistiu?\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #loopperfeito #satisfying #videoloop #jogomobile #selva #gamingclips",
+    "capa": "ESPERA ELE ERRAR O PULO",
+    "tema": "Loop perfeito (câmera em volta, pulos em ciclo)",
+    "origem": "gameplay_novo"
+  },
+  {
+    "id": "n08",
+    "tipo": "foto",
+    "arquivos": [
+      "media2/n08.jpg"
+    ],
+    "legenda": "Pais e mães: seu filho pode jogar Blockscend? Pode 👨‍👩‍👧\n✅ para todas as idades\n✅ modo criança com apelido sorteado\n✅ anúncios infantis\n✅ aviso para chamar um adulto antes de compras\nSalva e manda pra outra mãe ou pai.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #paisemaes #jogoinfantil #jogoseguro #maternidade #paternidade #familia",
+    "capa": "SEU FILHO PODE JOGAR?",
+    "tema": "Card para pais: todas as idades e modo criança",
+    "origem": "arte"
+  },
+  {
+    "id": "n09",
+    "tipo": "video",
+    "arquivos": [
+      "media2/n09.mp4"
+    ],
+    "legenda": "Desafio: conte os pulos em 5 segundos ⏱️\nA resposta aparece no fim. Acertou de primeira ou precisou ver de novo?\nManda pro amigo e vê quem conta certo.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #desafio #teste #contagemregressiva #mundocristal #jogoscasuais #brincadeira",
+    "capa": "CONTE OS PULOS EM 5 SEGUNDOS",
+    "tema": "Desafio com contagem regressiva: conte os pulos",
+    "origem": "gameplay_novo"
+  },
+  {
+    "id": "n10",
+    "tipo": "carrossel",
+    "arquivos": [
+      "media2/n10_1.jpg",
+      "media2/n10_2.jpg",
+      "media2/n10_3.jpg"
+    ],
+    "legenda": "Bingo do Blockscend 🎯\n16 coisas que todo jogador já fez (ou vai fazer). Quantas você marca?\nSalva, tira print, marca e manda pro amigo comparar.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #bingo #desafiodasemana #bingogamer #jogosonline #gamerbrasil #mobilegaming",
+    "capa": "BINGO DO BLOCKSCEND",
+    "tema": "Bingo de 16 situações (desafio da semana)",
+    "origem": "arte"
+  },
+  {
+    "id": "n11",
+    "tipo": "video",
+    "arquivos": [
+      "media2/n11.mp4"
+    ],
+    "legenda": "Antes de zerar vs depois de zerar 👑\nDia 1 no Mundo Pastel... e depois a coroa de Lenda com capa dourada.\nEm qual fase você está? Salva pra lembrar do objetivo.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #antesedepois #zerei #glowup #lenda #jogosandroid #conquista",
+    "capa": "ANTES E DEPOIS DE ZERAR",
+    "tema": "Antes/depois de zerar: dia 1 x coroa de Lenda",
+    "origem": "gameplay_novo"
+  },
+  {
+    "id": "n12",
+    "tipo": "carrossel",
+    "arquivos": [
+      "media2/n12_1.jpg",
+      "media2/n12_2.jpg",
+      "media2/n12_3.jpg",
+      "media2/n12_4.jpg",
+      "media2/n12_5.jpg"
+    ],
+    "legenda": "Batalha de roupas: escolhe 1 de cada duelo ⚔️\nNinja ou Astronauta? Rei ou Robô? Lava ou Gelo? Ouro ou Mecha?\nSalva suas escolhas e manda pro amigo ver se combina com as dele.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #batalhaderoupas #skins #estilo #escolhaum #personagem #gameroutfit",
+    "capa": "BATALHA DE ROUPAS",
+    "tema": "Batalha de roupas: 4 duelos de visuais",
+    "origem": "arte"
+  },
+  {
+    "id": "n13",
+    "tipo": "video",
+    "arquivos": [
+      "media2/n13.mp4"
+    ],
+    "legenda": "Tour pela torre em 10 segundos 🏢⬆️\nAndar 1 Pastel, 2 Cristal, 3 Selva, 4 Dourada, 5 Orbital, 6 Cyber e 7 Forja.\nAté que andar você chega?\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #tour #torre #7mundos #exploracao #jogo3d #plataforma",
+    "capa": "TOUR PELA TORRE EM 10s",
+    "tema": "Tour rápido pela torre: andar 1 ao 7",
+    "origem": "gameplay_novo"
+  },
+  {
+    "id": "n14",
+    "tipo": "foto",
+    "arquivos": [
+      "media2/n14.jpg"
+    ],
+    "legenda": "Onde você parou na torre? 🗺️\nDo Pastel (começo) até a Forja (topo). Salva esse mapa e volta aqui quando subir de andar.\nManda pro amigo e vê quem está mais alto.\nBlockscend é grátis na Play Store, link na bio.\n\n#blockscend #mapa #progresso #ondevoceparou #gamerlife #jogosmobile",
+    "capa": "ONDE VOCÊ PAROU?",
+    "tema": "Mapa da torre: onde você parou",
+    "origem": "arte"
+  }
+]
