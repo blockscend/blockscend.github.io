@@ -1,0 +1,29 @@
+{
+ "usados": [
+  {
+   "data": "2026-12-19",
+   "post": 1,
+   "arquivos": [
+    "media/dia01.mp4"
+   ],
+   "origem": "trailer"
+  },
+  {
+   "data": "2026-12-21",
+   "post": 3,
+   "arquivos": [
+    "media/dia03_1.jpg",
+    "media/dia03_2.jpg",
+    "media/dia03_3.jpg",
+    "media/dia03_4.jpg",
+    "media/dia03_5.jpg",
+    "media/dia03_6.jpg",
+    "media/dia03_7.jpg",
+    "media/dia03_8.jpg"
+   ],
+   "origem": "imagens dos mundos"
+  }
+ ],
+ "ultimo_tipo": "carrossel",
+ "ultimo_video_inedito": "2026-12-19"
+}
