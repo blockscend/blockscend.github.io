@@ -21,6 +21,31 @@
    "ig": "vrjogosandroid",
    "motivo": "6,4 mil seguidores mas segue 15 mil (perfil de troca de follow)",
    "data": "2026-12-22"
+  },
+  {
+   "ig": "games_mobilepro",
+   "motivo": "16,2 mil, mas posta mods 'unlimited/all unlocked'",
+   "data": "2026-12-23"
+  },
+  {
+   "ig": "dexxtronic",
+   "motivo": "9 mil, mas é russo (não brasileiro)",
+   "data": "2026-12-23"
+  },
+  {
+   "ig": "nomad.indies",
+   "motivo": "23,8 mil, BR, mas foca jogos indie de PC (texto fala de jogos mobile)",
+   "data": "2026-12-23"
+  },
+  {
+   "ig": "conrado_lusa",
+   "motivo": "11,9 mil, BR, mas foca PC/AAA (texto fala de jogos mobile)",
+   "data": "2026-12-23"
+  },
+  {
+   "ig": "contas_mpl_ugc",
+   "motivo": "nathy.gaming10, may.gaming1, jackie.playsbr, eunandyplays etc.: menos de 300 seguidores (perfis de anúncio do MPL)",
+   "data": "2026-12-23"
   }
  ],
  "comentarios_feitos": [
@@ -38,6 +63,29 @@
    "data": "2026-12-22",
    "rede": "tiktok",
    "video": "https://www.tiktok.com/@fossigames/video/7676854728264879367"
+  },
+  {
+   "data": "2026-12-23",
+   "rede": "tiktok",
+   "video": "https://www.tiktok.com/@jogosdesimulacao1/video/7703698485664648466"
+  },
+  {
+   "data": "2026-12-23",
+   "rede": "tiktok",
+   "video": "https://www.tiktok.com/@encantados_mobile/video/7707852708207774984"
+  },
+  {
+   "data": "2026-12-23",
+   "rede": "tiktok",
+   "video": "https://www.tiktok.com/@chael.dev/video/7722274778605702418"
   }
- ]
+ ],
+ "curtidas": [
+  {
+   "data": "2026-12-23",
+   "tiktok": 13,
+   "instagram": 10
+  }
+ ],
+ "nota_busca": "23/12: busca de perfis no Instagram por nome traz quase só contas pequenas ou de mods. Próxima tentativa: achar criadores pelos vídeos em alta do TikTok (#jogosmobile, #jogosandroid) e conferir se têm Instagram de 5 a 100 mil."
 }
