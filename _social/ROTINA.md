@@ -22,3 +22,7 @@
 
 ## Curtidas (22/12)
 - Por dia, de 20 a 30 curtidas espalhadas (com pausas de alguns segundos entre elas) em posts e comentários recentes de jogos mobile/indie brasileiros, nas duas redes. Nunca mais que 30 por dia. Nada de comentar "baixe meu jogo", nada de link em comentário.
+
+## TikTok (24/12)
+- Curtir por javascript (el.click()) NÃO grava no TikTok; usar clique real do mouse no coração. Mesmo assim, em 23 e 24/12 as curtidas foram desfeitas pela plataforma segundos depois (aba "Curtido" vazia) e todos os vídeos têm 0 visualizações: provável restrição da conta. Enquanto isso não for resolvido pelo Alexandre, não insistir em curtidas/comentários no TikTok (só publicar) e concentrar o engajamento no Instagram.
+- No Instagram, foto única rende muito menos que Reels (n02: 5 views x ~180 dos Reels).

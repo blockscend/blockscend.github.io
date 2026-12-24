@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "nota": "Reel DhBxqmWSERL (17/12) é turbinado (pago), não comparar com orgânico.",
  "posts": [
   {
@@ -7,18 +7,18 @@
    "rede": "instagram",
    "link": "https://www.instagram.com/blockscend.game/reel/DhBxqmWSERL/",
    "data": "2026-12-17",
-   "views": 5391,
+   "views": 5559,
    "curtidas": 16,
-   "medido": "2026-12-23"
+   "medido": "2026-12-24"
   },
   {
    "post": 1,
    "rede": "instagram",
    "link": "https://www.instagram.com/blockscend.game/reel/DhJSgF4SeW_/",
    "data": "2026-12-19",
-   "views": 176,
+   "views": 179,
    "curtidas": 1,
-   "medido": "2026-12-23"
+   "medido": "2026-12-24"
   },
   {
    "post": 1,
@@ -26,7 +26,7 @@
    "data": "2026-12-19",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-23"
+   "medido": "2026-12-24"
   },
   {
    "post": 3,
@@ -43,16 +43,16 @@
    "data": "2026-12-21",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-23"
+   "medido": "2026-12-24"
   },
   {
    "post": "n01",
    "rede": "instagram",
    "link": "https://www.instagram.com/blockscend.game/reel/DhPy0VjSi7U/",
    "data": "2026-12-22",
-   "views": 181,
+   "views": 183,
    "curtidas": 0,
-   "medido": "2026-12-23"
+   "medido": "2026-12-24"
   },
   {
    "post": "n01",
@@ -60,16 +60,16 @@
    "data": "2026-12-22",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-23"
+   "medido": "2026-12-24"
   },
   {
    "post": "n02",
    "rede": "instagram",
    "link": "https://www.instagram.com/blockscend.game/p/DhSXk1bypbF/",
    "data": "2026-12-23",
-   "views": 0,
+   "views": 5,
    "curtidas": 0,
-   "medido": "2026-12-23 (recém-publicado)"
+   "medido": "2026-12-24"
   },
   {
    "post": "n02",
@@ -77,12 +77,31 @@
    "data": "2026-12-23",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-23 (em análise)"
+   "medido": "2026-12-24"
+  },
+  {
+   "post": "n03",
+   "rede": "instagram",
+   "link": "https://www.instagram.com/blockscend.game/reel/DhU8X07Sj4o/",
+   "data": "2026-12-24",
+   "views": 0,
+   "curtidas": 0,
+   "medido": "2026-12-24 (recém-publicado)"
+  },
+  {
+   "post": "n03",
+   "rede": "tiktok",
+   "data": "2026-12-24",
+   "views": 0,
+   "curtidas": 0,
+   "medido": "2026-12-24 (processando)"
   }
  ],
  "seguidores": {
   "instagram": 1,
-  "data": "2026-12-23"
+  "tiktok": 0,
+  "data": "2026-12-24"
  },
- "nota_tiktok": "Todos os posts do TikTok seguem com 0 visualizações (19 a 22/12). Possível conta nova sem distribuição; vale o Alexandre checar a conta no app."
+ "nota_tiktok": "24/12: TODOS os posts do TikTok seguem com 0 visualizações e as curtidas que a conta dá são aceitas pela API (status 0) mas desfeitas segundos depois; a aba Curtido do perfil está vazia (nem as 13 de 23/12 ficaram). Forte sinal de conta restrita/shadowban. Alexandre avisado para checar no app (Configurações > Status da conta).",
+ "nota_formatos": "Reels de vídeo no IG ~180 views orgânicas; foto única (n02) só 5 views. Priorizar vídeo/carrossel no IG."
 }
