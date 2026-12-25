@@ -26,3 +26,10 @@
 ## TikTok (24/12)
 - Curtir por javascript (el.click()) NÃO grava no TikTok; usar clique real do mouse no coração. Mesmo assim, em 23 e 24/12 as curtidas foram desfeitas pela plataforma segundos depois (aba "Curtido" vazia) e todos os vídeos têm 0 visualizações: provável restrição da conta. Enquanto isso não for resolvido pelo Alexandre, não insistir em curtidas/comentários no TikTok (só publicar) e concentrar o engajamento no Instagram.
 - No Instagram, foto única rende muito menos que Reels (n02: 5 views x ~180 dos Reels).
+
+## Crescimento seguro (aprovado pelo Alexandre, 25/12)
+Nada de comprar seguidores/curtidas, robôs, apps de automação, "follow/unfollow" ou grupos de engajamento.
+- **Seguir contas do nicho (só Instagram, enquanto o TikTok estiver restrito):** até 15 por dia, com pausas de 20 a 60 s entre elas, só perfis brasileiros de jogos mobile, indie e gamers ativos (posts nos últimos 7 dias). Registrar em _social/seguidos.json (perfil, data). Não deixar de seguir em massa: no máximo 10 "deixar de seguir" por dia, só de quem não seguiu de volta após 14 dias.
+- **Sorteio do Pacote Completo:** publicar em 26/12 no Instagram (e no TikTok) a arte _social/media2/s01.jpg com a legenda de _social/sorteio.txt (comentários desativados, como sempre). Até 05/01, registrar em _social/sorteio.json quem compartilhou nos stories marcando @blockscend.game (aparece nas notificações/menções) e se segue o perfil. Em 05/01: sortear 3 entre os válidos (random com semente = data, guardar o resultado no arquivo), anunciar nos stories e avisar o Alexandre (SendUserMessage + PushNotification) para enviar os 3 códigos por DM. Lembrar nos stories 1x a cada 2 dias até o fim.
+- **Posts em parceria (Collab):** quando um criador aceitar o código, convidar para um post Collab no Instagram (ao postar: "Marcar pessoas" > "Convidar colaborador") com o vídeo dele ou um vídeo nosso, e repostar o conteúdo dele nos stories.
+- **Impulsionar:** só pelas contas do jogo (nunca pela conta particular do Alexandre). Valor e forma de pagamento definidos pelo Alexandre; ele cadastra o cartão. Ver _social/impulsionar.md.
