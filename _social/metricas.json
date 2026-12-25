@@ -120,5 +120,17 @@
   "data": "2026-12-25"
  },
  "nota_tiktok": "24/12: TODOS os posts do TikTok seguem com 0 visualizações e as curtidas que a conta dá são aceitas pela API (status 0) mas desfeitas segundos depois; a aba Curtido do perfil está vazia (nem as 13 de 23/12 ficaram). Forte sinal de conta restrita/shadowban. Alexandre avisado para checar no app (Configurações > Status da conta). 25/12: segue tudo com 0 visualizações (n01 a n03 e antigos); n04 ficou 'Conteúdo sob análise'.",
- "nota_formatos": "Reels de vídeo no IG ~140 a 185 views orgânicas (n03 fez 141 em 1 dia); foto única (n02) só 5 views. Priorizar Reels; carrossel n04 em teste."
+ "nota_formatos": "Reels de vídeo no IG ~140 a 185 views orgânicas (n03 fez 141 em 1 dia); foto única (n02) só 5 views. Priorizar Reels; carrossel n04 em teste.",
+ "impulsionamentos": [
+  {
+   "rede": "instagram",
+   "post": "s01",
+   "objetivo": "visitas ao perfil",
+   "valor": "R$ 6/dia x 4 dias = R$ 24 + impostos = R$ 27,31",
+   "pagamento": "Visa final 4886",
+   "criado": "2026-12-25",
+   "status": "em análise",
+   "aprovado_por": "Alexandre (25/12)"
+  }
+ ]
 }

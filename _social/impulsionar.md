@@ -5,4 +5,4 @@
 - Público: Brasil, 13 a 35 anos (anúncios não podem mirar menores de 13), interesses em jogos mobile.
 - O cartão é cadastrado pelo Alexandre em cada conta do jogo. Claude nunca digita dados de cartão.
 - Registrar cada impulsionamento em metricas.json (rede, post, valor, datas, resultado).
-- Situação em 25/12: Instagram aguardando cartão; TikTok com conta aparentemente restrita (0 visualizações), impulsionar só depois de resolver; YouTube: canal ainda não criado (falta o Alexandre concluir o cadastro da conta Google do jogo).
+- Situação em 25/12: Instagram: post do sorteio turbinado (R$ 27,31 de R$ 30 de dezembro; janeiro tem R$ 30 novos); TikTok com conta aparentemente restrita (0 visualizações), impulsionar só depois de resolver; YouTube: canal ainda não criado (falta o Alexandre concluir o cadastro da conta Google do jogo).
