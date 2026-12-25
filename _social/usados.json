@@ -51,8 +51,21 @@
    "origem": "gameplay_novo (Mundo Cyber, POV)",
    "legenda": "POV: seu primeiro pulo no Mundo Cyber 💜",
    "som_tiktok": "Neon Dark - Nigh22"
+  },
+  {
+   "data": "2026-12-25",
+   "post": "n04",
+   "arquivos": [
+    "media2/n04_1.jpg",
+    "media2/n04_2.jpg",
+    "media2/n04_3.jpg",
+    "media2/n04_4.jpg"
+   ],
+   "origem": "arte (meme expectativa vs realidade)",
+   "legenda": "Expectativa vs realidade jogando Blockscend 😅",
+   "som_tiktok": "All I Want for Christmas Is You - Mariah Carey"
   }
  ],
- "ultimo_tipo": "video",
+ "ultimo_tipo": "carrossel",
  "ultimo_video_inedito": "2026-12-24"
 }

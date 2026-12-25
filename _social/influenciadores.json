@@ -6,7 +6,8 @@
    "seguidores": "9,9 mil",
    "perfil": "listas e notícias de jogos mobile BR",
    "data": "2026-12-24",
-   "status": "enviada"
+   "status": "enviada",
+   "resposta_2026-12-25": "sem resposta"
   }
  ],
  "aceitaram": [],
@@ -80,6 +81,76 @@
    "ig": "thay_wins",
    "motivo": "perfil de anúncio do MPL",
    "data": "2026-12-24"
+  },
+  {
+   "ig": "ozzy_legends_oficial",
+   "motivo": "1,3 mil seguidores",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "black2k_",
+   "motivo": "463 seguidores",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "nerd_land_games",
+   "motivo": "7 mil, mas é loja de consoles/e-commerce",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "cdarkoficial",
+   "motivo": "perfil de um jogo, não criador",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "gamer_boy_brasil",
+   "motivo": "30 mil, mas foca nostalgia de console (PS1/PS2)",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "resenhagameclub",
+   "motivo": "86,7 mil, mas é portal de notícias de games em geral, não mobile",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "safezone.br",
+   "motivo": "7,4 mil, mas inativo desde 2021 e foca PC/console",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "jhonodez",
+   "motivo": "4,9 mil (abaixo de 5 mil)",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "_playall_",
+   "motivo": "3,2 mil seguidores",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "morcegonerd",
+   "motivo": "8,2 mil, mas é geek/quadrinhos",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "hallyson.berserk3.7",
+   "motivo": "542 seguidores",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "yvinniciusz",
+   "motivo": "1,1 mil (dev indie)",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "offlinenatela",
+   "motivo": "TikTok 62 mil, sem Instagram",
+   "data": "2026-12-25"
+  },
+  {
+   "ig": "topjogosandroid0",
+   "motivo": "divulga ports/MUGEN piratas",
+   "data": "2026-12-25"
   }
  ],
  "comentarios_feitos": [
@@ -127,6 +198,21 @@
    "data": "2026-12-24",
    "rede": "instagram",
    "video": "https://www.instagram.com/p/DhSwHQiv4kR/"
+  },
+  {
+   "data": "2026-12-25",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhJsuYMKmQU/"
+  },
+  {
+   "data": "2026-12-25",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DgveMJDyC0-/"
+  },
+  {
+   "data": "2026-12-25",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhTpo73OwwT/"
   }
  ],
  "curtidas": [
@@ -140,7 +226,13 @@
    "tiktok": 0,
    "instagram": 20,
    "nota": "11 curtidas no TikTok foram desfeitas pela plataforma (conta restrita?)"
+  },
+  {
+   "data": "2026-12-25",
+   "tiktok": 0,
+   "instagram": 21,
+   "nota": "TikTok sem engajamento (conta com 0 views, possível restrição)"
   }
  ],
- "nota_busca": "23/12: busca de perfis no Instagram por nome traz quase só contas pequenas ou de mods. Próxima tentativa: achar criadores pelos vídeos em alta do TikTok (#jogosmobile, #jogosandroid) e conferir se têm Instagram de 5 a 100 mil."
+ "nota_busca": "25/12: buscas no TikTok (usuários) e nas hashtags #jogosmobile/#jogosandroid do IG trazem quase só devs, lojas, mods ou contas fora da faixa. 'Contas semelhantes' do xchuqyt foi a melhor fonte. Próxima tentativa: 'Contas semelhantes' de criadores BR de jogos mobile de 10 a 50 mil e quem comenta/marca nos posts deles."
 }
