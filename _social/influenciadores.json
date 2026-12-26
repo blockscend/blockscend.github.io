@@ -6,11 +6,50 @@
    "seguidores": "9,9 mil",
    "perfil": "listas e notícias de jogos mobile BR",
    "data": "2026-12-24",
-   "status": "enviada",
-   "resposta_2026-12-25": "sem resposta"
+   "status": "aceitou",
+   "resposta_2026-12-25": "sem resposta",
+   "resposta_2026-12-26": "ACEITOU: 'Vou dar uma olhada no Blockscend com calma e, se curtir, mostro pra galera.' Alexandre avisado para mandar código."
+  },
+  {
+   "ig": "glmofc",
+   "nome": "Guilherme",
+   "seguidores": "57,8 mil",
+   "perfil": "gameplays de jogos mobile BR (motos/grau)",
+   "data": "2026-12-26",
+   "status": "enviada"
+  },
+  {
+   "ig": "tgs_244_",
+   "nome": "TGS",
+   "seguidores": "70,5 mil",
+   "perfil": "gamer mobile BR (Projeto Grau 2)",
+   "data": "2026-12-26",
+   "status": "enviada"
+  },
+  {
+   "ig": "jeffy_g4mer",
+   "nome": "Jeffy",
+   "seguidores": "60,5 mil",
+   "perfil": "jogos mobile BR (carros), parcerias via direct",
+   "data": "2026-12-26",
+   "status": "não entregue: conta não aceita pedidos de mensagem"
+  },
+  {
+   "ig": "maicondroidoficial_",
+   "nome": "Maicon",
+   "seguidores": "33,8 mil",
+   "perfil": "gamer mobile BR",
+   "data": "2026-12-26",
+   "status": "não entregue: conta não aceita pedidos de mensagem"
   }
  ],
- "aceitaram": [],
+ "aceitaram": [
+  {
+   "ig": "xchuqyt",
+   "data": "2026-12-26",
+   "codigo_enviado": false
+  }
+ ],
  "descartados": [
   {
    "ig": "_jogosmobile",
@@ -151,6 +190,106 @@
    "ig": "topjogosandroid0",
    "motivo": "divulga ports/MUGEN piratas",
    "data": "2026-12-25"
+  },
+  {
+   "ig": "baergames",
+   "motivo": "25,9 mil, mas console (PS5/Switch)",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "ecletiverso02",
+   "motivo": "4,4 mil e segue 5,4 mil",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "tinprime3d",
+   "motivo": "impressão 3D, não games",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "joakasbr",
+   "motivo": "8,3 mil, mas GTA/console",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "canal_duus_gamees",
+   "motivo": "memes de console, segue 6,3 mil",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "jogos_mobile_457",
+   "motivo": "22 seguidores",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "jogosmobile_nostalgia",
+   "motivo": "1,5 mil",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "gameparacelular",
+   "motivo": "vende jogos (checkout)",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "jogos.mobilebr",
+   "motivo": "6 seguidores",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "mundodroid2.0",
+   "motivo": "150 mil (acima de 100 mil)",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "a.m_tutoriais",
+   "motivo": "548 seguidores",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "riquesilva_yt",
+   "motivo": "1,5 mi",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "_rodri244",
+   "motivo": "105 mil (acima)",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "soltygames",
+   "motivo": "480 mil, estúdio",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "santosgames01",
+   "motivo": "356 mil, estúdio",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "litoraldograumta",
+   "motivo": "716, servidor MTA",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "157oficial",
+   "motivo": "perfil de jogo, 148 mil",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "mk59d_",
+   "motivo": "46 mil, mas foca GTA RP de PC",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "mano_da3",
+   "motivo": "link de download suspeito",
+   "data": "2026-12-26"
+  },
+  {
+   "ig": "3ds_alveras",
+   "motivo": "artista, não games mobile",
+   "data": "2026-12-26"
   }
  ],
  "comentarios_feitos": [
@@ -213,6 +352,31 @@
    "data": "2026-12-25",
    "rede": "instagram",
    "video": "https://www.instagram.com/p/DhTpo73OwwT/"
+  },
+  {
+   "data": "2026-12-26",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhY4a8vC5Dg/"
+  },
+  {
+   "data": "2026-12-26",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhYx70jh4HC/"
+  },
+  {
+   "data": "2026-12-26",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhY_13BhQzk/"
+  },
+  {
+   "data": "2026-12-26",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhYsYZaTiuf/"
+  },
+  {
+   "data": "2026-12-26",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhYaSwkipCM/"
   }
  ],
  "curtidas": [
@@ -232,7 +396,13 @@
    "tiktok": 0,
    "instagram": 21,
    "nota": "TikTok sem engajamento (conta com 0 views, possível restrição)"
+  },
+  {
+   "data": "2026-12-26",
+   "tiktok": 0,
+   "instagram": 21,
+   "nota": "TikTok sem engajamento (restrição)"
   }
  ],
- "nota_busca": "25/12: buscas no TikTok (usuários) e nas hashtags #jogosmobile/#jogosandroid do IG trazem quase só devs, lojas, mods ou contas fora da faixa. 'Contas semelhantes' do xchuqyt foi a melhor fonte. Próxima tentativa: 'Contas semelhantes' de criadores BR de jogos mobile de 10 a 50 mil e quem comenta/marca nos posts deles."
+ "nota_busca": "26/12: 'Contas semelhantes' de jeffy_g4mer/glmofc trouxe bons nomes no nicho de jogos mobile de moto/carro (grau). Vários criadores bloqueiam pedidos de mensagem: preferir quem tem 'parcerias via direct' e checar se a DM foi entregue."
 }

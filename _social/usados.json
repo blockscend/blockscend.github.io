@@ -64,8 +64,29 @@
    "origem": "arte (meme expectativa vs realidade)",
    "legenda": "Expectativa vs realidade jogando Blockscend 😅",
    "som_tiktok": "All I Want for Christmas Is You - Mariah Carey"
+  },
+  {
+   "data": "2026-12-26",
+   "post": "n05",
+   "arquivos": [
+    "media2/n05.mp4"
+   ],
+   "origem": "gameplay_novo (ranking dos 7 mundos)",
+   "legenda": "Ranking dos mundos mais difíceis do Blockscend 🏆",
+   "som_tiktok": "BRAZILIAN DANÇA PHONK (Sped Up)"
+  },
+  {
+   "data": "2026-12-26",
+   "post": "s01",
+   "rede": "tiktok",
+   "arquivos": [
+    "media2/s01.jpg"
+   ],
+   "origem": "arte sorteio",
+   "legenda": "sorteio.txt",
+   "som_tiktok": "Socadona - Ludmilla"
   }
  ],
- "ultimo_tipo": "carrossel",
+ "ultimo_tipo": "video",
  "ultimo_video_inedito": "2026-12-24"
 }

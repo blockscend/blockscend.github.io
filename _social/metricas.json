@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-26",
  "nota": "Reel DhBxqmWSERL (17/12) é turbinado (pago), não comparar com orgânico.",
  "posts": [
   {
@@ -18,7 +18,7 @@
    "data": "2026-12-19",
    "views": 180,
    "curtidas": 1,
-   "medido": "2026-12-25"
+   "medido": "2026-12-26"
   },
   {
    "post": 1,
@@ -26,7 +26,7 @@
    "data": "2026-12-19",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-25"
+   "medido": "2026-12-26"
   },
   {
    "post": 3,
@@ -43,7 +43,7 @@
    "data": "2026-12-21",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-25"
+   "medido": "2026-12-26"
   },
   {
    "post": "n01",
@@ -52,7 +52,7 @@
    "data": "2026-12-22",
    "views": 184,
    "curtidas": 0,
-   "medido": "2026-12-25"
+   "medido": "2026-12-26"
   },
   {
    "post": "n01",
@@ -60,7 +60,7 @@
    "data": "2026-12-22",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-25"
+   "medido": "2026-12-26"
   },
   {
    "post": "n02",
@@ -77,7 +77,7 @@
    "data": "2026-12-23",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-25"
+   "medido": "2026-12-26"
   },
   {
    "post": "n03",
@@ -86,7 +86,7 @@
    "data": "2026-12-24",
    "views": 141,
    "curtidas": 0,
-   "medido": "2026-12-25"
+   "medido": "2026-12-26"
   },
   {
    "post": "n03",
@@ -94,16 +94,16 @@
    "data": "2026-12-24",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-25"
+   "medido": "2026-12-26"
   },
   {
    "post": "n04",
    "rede": "instagram",
    "link": "https://www.instagram.com/p/DhXhEJ0kYxZ/",
    "data": "2026-12-25",
-   "views": 0,
+   "views": null,
    "curtidas": 0,
-   "medido": "2026-12-25 (recém-publicado)"
+   "medido": "2026-12-26"
   },
   {
    "post": "n04",
@@ -111,16 +111,42 @@
    "data": "2026-12-25",
    "views": 0,
    "curtidas": 0,
-   "medido": "2026-12-25 (em análise)"
+   "medido": "2026-12-26"
+  },
+  {
+   "post": "s01",
+   "rede": "instagram",
+   "link": "https://www.instagram.com/blockscend.game/p/DhYoDc1SQaB/",
+   "data": "2026-12-25",
+   "views": null,
+   "curtidas": 0,
+   "medido": "2026-12-26"
+  },
+  {
+   "post": "n05",
+   "rede": "instagram",
+   "link": "https://www.instagram.com/blockscend.game/reel/DhaGJyZSP_W/",
+   "data": "2026-12-26",
+   "views": 0,
+   "curtidas": 0,
+   "medido": "2026-12-26 (recém-publicado)"
+  },
+  {
+   "post": "n05",
+   "rede": "tiktok",
+   "data": "2026-12-26",
+   "views": 0,
+   "curtidas": 0,
+   "medido": "2026-12-26"
   }
  ],
  "seguidores": {
   "instagram": 1,
   "tiktok": 0,
-  "data": "2026-12-25"
+  "data": "2026-12-26"
  },
- "nota_tiktok": "24/12: TODOS os posts do TikTok seguem com 0 visualizações e as curtidas que a conta dá são aceitas pela API (status 0) mas desfeitas segundos depois; a aba Curtido do perfil está vazia (nem as 13 de 23/12 ficaram). Forte sinal de conta restrita/shadowban. Alexandre avisado para checar no app (Configurações > Status da conta). 25/12: segue tudo com 0 visualizações (n01 a n03 e antigos); n04 ficou 'Conteúdo sob análise'.",
- "nota_formatos": "Reels de vídeo no IG ~140 a 185 views orgânicas (n03 fez 141 em 1 dia); foto única (n02) só 5 views. Priorizar Reels; carrossel n04 em teste.",
+ "nota_tiktok": "24/12: TODOS os posts do TikTok seguem com 0 visualizações e as curtidas que a conta dá são aceitas pela API (status 0) mas desfeitas segundos depois; a aba Curtido do perfil está vazia (nem as 13 de 23/12 ficaram). Forte sinal de conta restrita/shadowban. Alexandre avisado para checar no app (Configurações > Status da conta). 25/12: segue tudo com 0 visualizações (n01 a n03 e antigos); n04 ficou 'Conteúdo sob análise'. 26/12: segue tudo com 0 visualizações; n05 publicado; sorteio s01 ficou 'Conteúdo sob análise'.",
+ "nota_formatos": "Reels seguem como único formato com alcance orgânico (141 a 184 views); fotos/carrossel ficam perto de 0 (n04 sem curtidas). Priorizar Reels; nas imagens, testar carrossel com gancho forte.",
  "impulsionamentos": [
   {
    "rede": "instagram",
@@ -129,7 +155,7 @@
    "valor": "R$ 6/dia x 4 dias = R$ 24 + impostos = R$ 27,31",
    "pagamento": "Visa final 4886",
    "criado": "2026-12-25",
-   "status": "em análise",
+   "status": "REJEITADO pelo Instagram (R$ 0 gasto), visto em 26/12; Alexandre avisado, pode contestar",
    "aprovado_por": "Alexandre (25/12)"
   }
  ]
