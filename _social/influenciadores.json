@@ -47,7 +47,10 @@
   {
    "ig": "xchuqyt",
    "data": "2026-12-26",
-   "codigo_enviado": false
+   "codigo_enviado": true,
+   "codigos": 5,
+   "enviado_em": "2026-12-26",
+   "nota": "5 códigos (linhas 1 a 5 do promotion_codes.csv do Play Console), 1 pra ele e 4 pra amigos/seguidores, a pedido do Alexandre. Códigos não ficam no repo (público)."
   }
  ],
  "descartados": [
@@ -404,5 +407,11 @@
    "nota": "TikTok sem engajamento (restrição)"
   }
  ],
- "nota_busca": "26/12: 'Contas semelhantes' de jeffy_g4mer/glmofc trouxe bons nomes no nicho de jogos mobile de moto/carro (grau). Vários criadores bloqueiam pedidos de mensagem: preferir quem tem 'parcerias via direct' e checar se a DM foi entregue."
+ "nota_busca": "26/12: 'Contas semelhantes' de jeffy_g4mer/glmofc trouxe bons nomes no nicho de jogos mobile de moto/carro (grau). Vários criadores bloqueiam pedidos de mensagem: preferir quem tem 'parcerias via direct' e checar se a DM foi entregue.",
+ "codigos_usados": {
+  "promocao": "Influenciadores - Pacote Completo",
+  "total": 30,
+  "enviados": 5,
+  "proximo": "linha 6 do CSV"
+ }
 }
