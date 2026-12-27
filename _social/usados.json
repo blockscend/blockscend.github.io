@@ -85,6 +85,16 @@
    "origem": "arte sorteio",
    "legenda": "sorteio.txt",
    "som_tiktok": "Socadona - Ludmilla"
+  },
+  {
+   "data": "2026-12-27",
+   "post": "n06",
+   "arquivos": [
+    "media2/n06.jpg"
+   ],
+   "origem": "arte (bastidores: câmera em código no Godot)",
+   "legenda": "Bastidores de um jogo indie brasileiro 🛠️🇧🇷",
+   "som_tiktok": "Extraordinary Moment - Chillout & D'Michel Leb"
   }
  ],
  "ultimo_tipo": "video",

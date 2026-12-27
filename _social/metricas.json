@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26",
+ "atualizado": "2026-12-27",
  "nota": "Reel DhBxqmWSERL (17/12) é turbinado (pago), não comparar com orgânico.",
  "posts": [
   {
@@ -138,15 +138,68 @@
    "views": 0,
    "curtidas": 0,
    "medido": "2026-12-26"
+  },
+  {
+   "post": "n05",
+   "rede": "instagram",
+   "data": "2026-12-26",
+   "views": 220,
+   "curtidas": 0,
+   "medido": "2026-12-27",
+   "link": "https://www.instagram.com/blockscend.game/reel/DhaGJyZSP_W/"
+  },
+  {
+   "post": "n03",
+   "rede": "instagram",
+   "data": "2026-12-24",
+   "views": 144,
+   "curtidas": null,
+   "medido": "2026-12-27",
+   "link": "https://www.instagram.com/blockscend.game/reel/DhU8X07Sj4o/"
+  },
+  {
+   "post": "n01",
+   "rede": "instagram",
+   "data": "2026-12-22",
+   "views": 185,
+   "curtidas": null,
+   "medido": "2026-12-27",
+   "link": "https://www.instagram.com/blockscend.game/reel/DhPy0VjSi7U/"
+  },
+  {
+   "post": "s01",
+   "rede": "instagram",
+   "data": "2026-12-25",
+   "views": null,
+   "curtidas": 0,
+   "medido": "2026-12-27",
+   "link": "https://www.instagram.com/blockscend.game/p/DhYoDc1SQaB/"
+  },
+  {
+   "post": "n06",
+   "rede": "instagram",
+   "data": "2026-12-27",
+   "views": null,
+   "curtidas": 0,
+   "medido": "2026-12-27",
+   "link": "https://www.instagram.com/blockscend.game/p/DhcqmNFy5hV/"
+  },
+  {
+   "post": "todos",
+   "rede": "tiktok",
+   "data": "2026-12-19..27",
+   "views": 0,
+   "curtidas": 0,
+   "medido": "2026-12-27"
   }
  ],
  "seguidores": {
-  "instagram": 1,
+  "instagram": 3,
   "tiktok": 0,
-  "data": "2026-12-26"
+  "data": "2026-12-27"
  },
- "nota_tiktok": "24/12: TODOS os posts do TikTok seguem com 0 visualizações e as curtidas que a conta dá são aceitas pela API (status 0) mas desfeitas segundos depois; a aba Curtido do perfil está vazia (nem as 13 de 23/12 ficaram). Forte sinal de conta restrita/shadowban. Alexandre avisado para checar no app (Configurações > Status da conta). 25/12: segue tudo com 0 visualizações (n01 a n03 e antigos); n04 ficou 'Conteúdo sob análise'. 26/12: segue tudo com 0 visualizações; n05 publicado; sorteio s01 ficou 'Conteúdo sob análise'.",
- "nota_formatos": "Reels seguem como único formato com alcance orgânico (141 a 184 views); fotos/carrossel ficam perto de 0 (n04 sem curtidas). Priorizar Reels; nas imagens, testar carrossel com gancho forte.",
+ "nota_tiktok": "24/12: TODOS os posts do TikTok seguem com 0 visualizações e as curtidas que a conta dá são aceitas pela API (status 0) mas desfeitas segundos depois; a aba Curtido do perfil está vazia (nem as 13 de 23/12 ficaram). Forte sinal de conta restrita/shadowban. Alexandre avisado para checar no app (Configurações > Status da conta). 25/12: segue tudo com 0 visualizações (n01 a n03 e antigos); n04 ficou 'Conteúdo sob análise'. 26/12: segue tudo com 0 visualizações; n05 publicado; sorteio s01 ficou 'Conteúdo sob análise'. 27/12: segue tudo com 0 visualizações; n06 (foto) publicado e ficou 'Conteúdo sob análise'.",
+ "nota_formatos": "Reels seguem como único formato com alcance orgânico (141 a 184 views); fotos/carrossel ficam perto de 0 (n04 sem curtidas). Priorizar Reels; nas imagens, testar carrossel com gancho forte. 27/12: n05 (ranking, Reel) é o melhor da semana com 220 views; repetir formato ranking/top com variação. Comentários genuínos em posts de devs indie BR trouxeram 2 seguidores (trevo_jogo, o.fabricio.souza).",
  "impulsionamentos": [
   {
    "rede": "instagram",

@@ -16,7 +16,8 @@
    "seguidores": "57,8 mil",
    "perfil": "gameplays de jogos mobile BR (motos/grau)",
    "data": "2026-12-26",
-   "status": "enviada"
+   "status": "enviada",
+   "resposta_2026-12-27": "sem resposta"
   },
   {
    "ig": "tgs_244_",
@@ -24,7 +25,8 @@
    "seguidores": "70,5 mil",
    "perfil": "gamer mobile BR (Projeto Grau 2)",
    "data": "2026-12-26",
-   "status": "enviada"
+   "status": "enviada",
+   "resposta_2026-12-27": "sem resposta"
   },
   {
    "ig": "jeffy_g4mer",
@@ -41,6 +43,46 @@
    "perfil": "gamer mobile BR",
    "data": "2026-12-26",
    "status": "não entregue: conta não aceita pedidos de mensagem"
+  },
+  {
+   "ig": "brunokofc_",
+   "nome": "Bruno",
+   "seguidores": "8,5 mil",
+   "perfil": "criador de conteúdo do Projeto Grau 2",
+   "data": "2026-12-27",
+   "status": "enviada"
+  },
+  {
+   "ig": "jh012.ofc",
+   "nome": "JH",
+   "seguidores": "11,1 mil",
+   "perfil": "gamer criador de conteúdo (YouTube/TikTok)",
+   "data": "2026-12-27",
+   "status": "enviada"
+  },
+  {
+   "ig": "icbrowofc",
+   "nome": "IC Brow",
+   "seguidores": "14,2 mil",
+   "perfil": "criador BR de jogos mobile (motos)",
+   "data": "2026-12-27",
+   "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)"
+  },
+  {
+   "ig": "jean_gamer.7",
+   "nome": "Jean",
+   "seguidores": "37,6 mil",
+   "perfil": "youtuber gamer mobile BR",
+   "data": "2026-12-27",
+   "status": "enviada"
+  },
+  {
+   "ig": "r7__grau",
+   "nome": "R7",
+   "seguidores": "9,8 mil",
+   "perfil": "criador e influenciador de jogos de grau",
+   "data": "2026-12-27",
+   "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)"
   }
  ],
  "aceitaram": [
@@ -293,6 +335,36 @@
    "ig": "3ds_alveras",
    "motivo": "artista, não games mobile",
    "data": "2026-12-26"
+  },
+  {
+   "ig": "_rodri244",
+   "motivo": "105 mil (acima de 100 mil)",
+   "data": "2026-12-27"
+  },
+  {
+   "ig": "rodograu59",
+   "motivo": "perfil oficial de jogo Roblox, não criador",
+   "data": "2026-12-27"
+  },
+  {
+   "ig": "mano_da3",
+   "motivo": "68,8 mil, mas link de download por encurtador (possível APK)",
+   "data": "2026-12-27"
+  },
+  {
+   "ig": "fnx_mod021",
+   "motivo": "divulga mods",
+   "data": "2026-12-27"
+  },
+  {
+   "ig": "boquenilda.01",
+   "motivo": "perfil gerado por IA, vende conta",
+   "data": "2026-12-27"
+  },
+  {
+   "ig": "gameparacelular",
+   "motivo": "vende jogos mobile (loja)",
+   "data": "2026-12-27"
   }
  ],
  "comentarios_feitos": [
