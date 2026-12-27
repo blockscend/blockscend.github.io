@@ -6,3 +6,6 @@
 - O cartão é cadastrado pelo Alexandre em cada conta do jogo. Claude nunca digita dados de cartão.
 - Registrar cada impulsionamento em metricas.json (rede, post, valor, datas, resultado).
 - Situação em 25/12: Instagram: post do sorteio turbinado (R$ 27,31 de R$ 30 de dezembro; janeiro tem R$ 30 novos); TikTok com conta aparentemente restrita (0 visualizações), impulsionar só depois de resolver; YouTube: canal ainda não criado (falta o Alexandre concluir o cadastro da conta Google do jogo).
+- 27/12: Alexandre autorizou ativar YouTube e TikTok. Deixados prontos para ele pagar:
+  - YouTube (Google Ads 727-971-8197, conta do jogo): Short n01, meta crescimento do público, Brasil, orçamento total R$ 27 (27/12 a 10/01). Falta cadastrar forma de pagamento e clicar Promover.
+  - TikTok (@blockscend.game, Promover): vídeo "Só 1% passa dessa fase", pacote "Alcance mais pessoas" R$ 24 (12 h). Falta escolher cartão ou PIX e pagar. O fato de o Promover estar liberado reforça que a conta não está bloqueada.
