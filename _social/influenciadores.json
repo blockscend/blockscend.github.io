@@ -17,7 +17,8 @@
    "perfil": "gameplays de jogos mobile BR (motos/grau)",
    "data": "2026-12-26",
    "status": "enviada",
-   "resposta_2026-12-27": "sem resposta"
+   "resposta_2026-12-27": "sem resposta",
+   "resposta_2026-12-28": "sem resposta"
   },
   {
    "ig": "tgs_244_",
@@ -26,7 +27,8 @@
    "perfil": "gamer mobile BR (Projeto Grau 2)",
    "data": "2026-12-26",
    "status": "enviada",
-   "resposta_2026-12-27": "sem resposta"
+   "resposta_2026-12-27": "sem resposta",
+   "resposta_2026-12-28": "sem resposta"
   },
   {
    "ig": "jeffy_g4mer",
@@ -50,7 +52,8 @@
    "seguidores": "8,5 mil",
    "perfil": "criador de conteúdo do Projeto Grau 2",
    "data": "2026-12-27",
-   "status": "enviada"
+   "status": "enviada",
+   "resposta_2026-12-28": "sem resposta"
   },
   {
    "ig": "jh012.ofc",
@@ -58,7 +61,8 @@
    "seguidores": "11,1 mil",
    "perfil": "gamer criador de conteúdo (YouTube/TikTok)",
    "data": "2026-12-27",
-   "status": "enviada"
+   "status": "enviada",
+   "resposta_2026-12-28": "sem resposta"
   },
   {
    "ig": "icbrowofc",
@@ -66,7 +70,8 @@
    "seguidores": "14,2 mil",
    "perfil": "criador BR de jogos mobile (motos)",
    "data": "2026-12-27",
-   "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)"
+   "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)",
+   "resposta_2026-12-28": "sem resposta"
   },
   {
    "ig": "jean_gamer.7",
@@ -74,7 +79,8 @@
    "seguidores": "37,6 mil",
    "perfil": "youtuber gamer mobile BR",
    "data": "2026-12-27",
-   "status": "enviada"
+   "status": "enviada",
+   "resposta_2026-12-28": "sem resposta"
   },
   {
    "ig": "r7__grau",
@@ -82,7 +88,24 @@
    "seguidores": "9,8 mil",
    "perfil": "criador e influenciador de jogos de grau",
    "data": "2026-12-27",
-   "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)"
+   "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)",
+   "resposta_2026-12-28": "sem resposta"
+  },
+  {
+   "ig": "ocabecatv",
+   "nome": "Cabeça",
+   "seguidores": "46,7 mil",
+   "perfil": "gamer BR, gameplay de jogos de moto/grau, 300 mil no YouTube",
+   "data": "2026-12-28",
+   "status": "enviada"
+  },
+  {
+   "ig": "canalsrjp",
+   "nome": "JP",
+   "seguidores": "5,3 mil",
+   "perfil": "gamer BR de jogos mobile (MU Origin 3, Pokémon GO)",
+   "data": "2026-12-28",
+   "status": "enviada"
   }
  ],
  "aceitaram": [
@@ -365,6 +388,21 @@
    "ig": "gameparacelular",
    "motivo": "vende jogos mobile (loja)",
    "data": "2026-12-27"
+  },
+  {
+   "ig": "vz.gamer_7",
+   "motivo": "45 mil, mas bio manda baixar jogos por link (possível APK)",
+   "data": "2026-12-28"
+  },
+  {
+   "ig": "mkviciogamesoficial",
+   "motivo": "91 mil, memes de Mortal Kombat (não é mobile)",
+   "data": "2026-12-28"
+  },
+  {
+   "ig": "chagas_games_",
+   "motivo": "104 mil (acima de 100 mil)",
+   "data": "2026-12-28"
   }
  ],
  "comentarios_feitos": [
