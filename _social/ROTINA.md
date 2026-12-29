@@ -40,3 +40,8 @@ Nada de comprar seguidores/curtidas, robôs, apps de automação, "follow/unfoll
 - Todo dia, publicar o VÍDEO do dia (só vídeos; nos dias de imagem, repostar um Short ainda não publicado no YouTube, da fila posts2/posts). Envio: studio.youtube.com/channel/UCP6yW-AIy774OQTjv1lDQjQ/videos/upload?d=ud > file input > título curto com gancho + #shorts > "Não é conteúdo para crianças" (público-alvo 13+ dos posts; mudar se o Alexandre pedir) > Avançar x3 > Público > Publicar.
 - Registrar em publicados.json na chave "youtube". Primeiro Short: n01 (https://youtube.com/shorts/_CY1PCjH87U).
 - Impulsionamento no YouTube: R$ 30/mês (ver impulsionar.md); precisa de forma de pagamento cadastrada pelo Alexandre no Google Ads da conta do jogo.
+
+## Seguir de volta (pedido do Alexandre, 29/12)
+- Todo dia, seguir de volta TODOS os novos seguidores do perfil do jogo no Instagram (instagram.com/blockscend.game/followers/, botão "Seguir" ao lado do nome) e no TikTok (perfil > Seguidores > "Siga de volta"), com pausas de 5 a 10 s entre cada um. Exceção: não seguir a conta pessoal do Alexandre (xandytiradao). Esses follow-backs contam no limite diário de seguir (máx. 15 por dia no total; se passar, continua no dia seguinte).
+- TikTok: ao seguir de volta, a pessoa vira "amiga" e a conta está com comentários para "Amigos". Por isso, em TODO post do TikTok desmarcar "Comentário" antes de publicar (hoje: 0 publicações aceitam comentários).
+- 29/12: seguidos de volta no Instagram darknessofficialremember e masterbuilder.game (trevo_jogo e o.fabricio.souza já eram seguidos); no TikTok, Moisés (user80076077634781).
