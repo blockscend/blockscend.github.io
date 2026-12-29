@@ -8,7 +8,8 @@
    "data": "2026-12-24",
    "status": "aceitou",
    "resposta_2026-12-25": "sem resposta",
-   "resposta_2026-12-26": "ACEITOU: 'Vou dar uma olhada no Blockscend com calma e, se curtir, mostro pra galera.' Alexandre avisado para mandar código."
+   "resposta_2026-12-26": "ACEITOU: 'Vou dar uma olhada no Blockscend com calma e, se curtir, mostro pra galera.' Alexandre avisado para mandar código.",
+   "resposta_2026-12-29": "já aceitou"
   },
   {
    "ig": "glmofc",
@@ -18,7 +19,8 @@
    "data": "2026-12-26",
    "status": "enviada",
    "resposta_2026-12-27": "sem resposta",
-   "resposta_2026-12-28": "sem resposta"
+   "resposta_2026-12-28": "sem resposta",
+   "resposta_2026-12-29": "sem resposta"
   },
   {
    "ig": "tgs_244_",
@@ -28,7 +30,8 @@
    "data": "2026-12-26",
    "status": "enviada",
    "resposta_2026-12-27": "sem resposta",
-   "resposta_2026-12-28": "sem resposta"
+   "resposta_2026-12-28": "sem resposta",
+   "resposta_2026-12-29": "sem resposta"
   },
   {
    "ig": "jeffy_g4mer",
@@ -53,7 +56,8 @@
    "perfil": "criador de conteúdo do Projeto Grau 2",
    "data": "2026-12-27",
    "status": "enviada",
-   "resposta_2026-12-28": "sem resposta"
+   "resposta_2026-12-28": "sem resposta",
+   "resposta_2026-12-29": "sem resposta"
   },
   {
    "ig": "jh012.ofc",
@@ -62,7 +66,8 @@
    "perfil": "gamer criador de conteúdo (YouTube/TikTok)",
    "data": "2026-12-27",
    "status": "enviada",
-   "resposta_2026-12-28": "sem resposta"
+   "resposta_2026-12-28": "sem resposta",
+   "resposta_2026-12-29": "sem resposta"
   },
   {
    "ig": "icbrowofc",
@@ -71,7 +76,8 @@
    "perfil": "criador BR de jogos mobile (motos)",
    "data": "2026-12-27",
    "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)",
-   "resposta_2026-12-28": "sem resposta"
+   "resposta_2026-12-28": "sem resposta",
+   "resposta_2026-12-29": "sem resposta"
   },
   {
    "ig": "jean_gamer.7",
@@ -80,7 +86,8 @@
    "perfil": "youtuber gamer mobile BR",
    "data": "2026-12-27",
    "status": "enviada",
-   "resposta_2026-12-28": "sem resposta"
+   "resposta_2026-12-28": "sem resposta",
+   "resposta_2026-12-29": "sem resposta"
   },
   {
    "ig": "r7__grau",
@@ -89,7 +96,8 @@
    "perfil": "criador e influenciador de jogos de grau",
    "data": "2026-12-27",
    "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)",
-   "resposta_2026-12-28": "sem resposta"
+   "resposta_2026-12-28": "sem resposta",
+   "resposta_2026-12-29": "sem resposta"
   },
   {
    "ig": "ocabecatv",
@@ -97,7 +105,8 @@
    "seguidores": "46,7 mil",
    "perfil": "gamer BR, gameplay de jogos de moto/grau, 300 mil no YouTube",
    "data": "2026-12-28",
-   "status": "enviada"
+   "status": "enviada",
+   "resposta_2026-12-29": "sem resposta"
   },
   {
    "ig": "canalsrjp",
@@ -105,6 +114,23 @@
    "seguidores": "5,3 mil",
    "perfil": "gamer BR de jogos mobile (MU Origin 3, Pokémon GO)",
    "data": "2026-12-28",
+   "status": "enviada",
+   "resposta_2026-12-29": "sem resposta"
+  },
+  {
+   "ig": "santosgrauu_",
+   "nome": "Santos",
+   "seguidores": "34,9 mil",
+   "perfil": "criador BR de vídeos de jogos mobile (Elite Auto Brasil)",
+   "data": "2026-12-29",
+   "status": "não entregue: conta não aceita pedidos de mensagem"
+  },
+  {
+   "ig": "mobilecommunitygg",
+   "nome": "Mobile Community",
+   "seguidores": "8,2 mil",
+   "perfil": "comunidade BR de competitivo e novidades de jogos mobile",
+   "data": "2026-12-29",
    "status": "enviada"
   }
  ],
@@ -403,6 +429,26 @@
    "ig": "chagas_games_",
    "motivo": "104 mil (acima de 100 mil)",
    "data": "2026-12-28"
+  },
+  {
+   "ig": "wsgaming6",
+   "motivo": "48 mil, mas o linktree distribui APKs/mods de GTA",
+   "data": "2026-12-29"
+  },
+  {
+   "ig": "jhonystark8",
+   "motivo": "848 mil (acima de 100 mil)",
+   "data": "2026-12-29"
+  },
+  {
+   "ig": "joaorezenha",
+   "motivo": "2,8 mil (abaixo de 5 mil)",
+   "data": "2026-12-29"
+  },
+  {
+   "ig": "apkgames26",
+   "motivo": "perfil de APKs",
+   "data": "2026-12-29"
   }
  ],
  "comentarios_feitos": [
@@ -490,6 +536,26 @@
    "data": "2026-12-26",
    "rede": "instagram",
    "video": "https://www.instagram.com/p/DhYaSwkipCM/"
+  },
+  {
+   "data": "2026-12-29",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/Dhea3VJB3dy/"
+  },
+  {
+   "data": "2026-12-29",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhgBvkrBs3u/"
+  },
+  {
+   "data": "2026-12-29",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/Dhd9XozhfaL/"
+  },
+  {
+   "data": "2026-12-29",
+   "rede": "instagram",
+   "video": "https://www.instagram.com/p/DhgiNEiNfUi/"
   }
  ],
  "curtidas": [
@@ -515,6 +581,12 @@
    "tiktok": 0,
    "instagram": 21,
    "nota": "TikTok sem engajamento (restrição)"
+  },
+  {
+   "data": "2026-12-29",
+   "tiktok": 0,
+   "instagram": 22,
+   "nota": "#jogosmobile e #indiegamebr, clique real com pausas"
   }
  ],
  "nota_busca": "26/12: 'Contas semelhantes' de jeffy_g4mer/glmofc trouxe bons nomes no nicho de jogos mobile de moto/carro (grau). Vários criadores bloqueiam pedidos de mensagem: preferir quem tem 'parcerias via direct' e checar se a DM foi entregue.",

@@ -283,15 +283,127 @@
    "curtidas": null,
    "medido": "2026-12-28",
    "link": "https://www.instagram.com/blockscend.game/reel/DhPy0VjSi7U/"
+  },
+  {
+   "post": "n01",
+   "rede": "tiktok",
+   "data": null,
+   "views": 12000,
+   "curtidas": 16,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n07",
+   "rede": "tiktok",
+   "data": null,
+   "views": 0,
+   "curtidas": 0,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n06",
+   "rede": "tiktok",
+   "data": null,
+   "views": 3,
+   "curtidas": 0,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n05",
+   "rede": "tiktok",
+   "data": null,
+   "views": 1,
+   "curtidas": 0,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "s01",
+   "rede": "tiktok",
+   "data": null,
+   "views": 2,
+   "curtidas": 0,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n04",
+   "rede": "tiktok",
+   "data": null,
+   "views": 1,
+   "curtidas": 0,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n03",
+   "rede": "tiktok",
+   "data": null,
+   "views": 1,
+   "curtidas": 0,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n02",
+   "rede": "tiktok",
+   "data": null,
+   "views": 2,
+   "curtidas": 0,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n01",
+   "rede": "youtube",
+   "data": null,
+   "views": 1705,
+   "curtidas": null,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n07",
+   "rede": "youtube",
+   "data": null,
+   "views": 644,
+   "curtidas": null,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n07",
+   "rede": "instagram",
+   "data": null,
+   "views": 125,
+   "curtidas": null,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n05",
+   "rede": "instagram",
+   "data": null,
+   "views": 224,
+   "curtidas": null,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n03",
+   "rede": "instagram",
+   "data": null,
+   "views": 146,
+   "curtidas": null,
+   "medido": "2026-12-29"
+  },
+  {
+   "post": "n01",
+   "rede": "instagram",
+   "data": null,
+   "views": 186,
+   "curtidas": null,
+   "medido": "2026-12-29"
   }
  ],
  "seguidores": {
-  "instagram": 3,
+  "instagram": 4,
   "tiktok": 1,
-  "data": "2026-12-28"
+  "data": "2026-12-29"
  },
  "nota_tiktok": "24/12: TODOS os posts do TikTok seguem com 0 visualizações e as curtidas que a conta dá são aceitas pela API (status 0) mas desfeitas segundos depois; a aba Curtido do perfil está vazia (nem as 13 de 23/12 ficaram). Forte sinal de conta restrita/shadowban. Alexandre avisado para checar no app (Configurações > Status da conta). 25/12: segue tudo com 0 visualizações (n01 a n03 e antigos); n04 ficou 'Conteúdo sob análise'. 26/12: segue tudo com 0 visualizações; n05 publicado; sorteio s01 ficou 'Conteúdo sob análise'. 27/12: segue tudo com 0 visualizações; n06 (foto) publicado e ficou 'Conteúdo sob análise'. 28/12: DESTRAVOU: n01 ('Só 1% passa', Forja) chegou a 12 mil visualizações e 16 curtidas no TikTok; demais posts com 1 a 3 views (saíram do zero). n07 publicado sem análise.",
- "nota_formatos": "Reels seguem como único formato com alcance orgânico (141 a 184 views); fotos/carrossel ficam perto de 0 (n04 sem curtidas). Priorizar Reels; nas imagens, testar carrossel com gancho forte. 27/12: n05 (ranking, Reel) é o melhor da semana com 220 views; repetir formato ranking/top com variação. Comentários genuínos em posts de devs indie BR trouxeram 2 seguidores (trevo_jogo, o.fabricio.souza). 28/12: n01 'Só 1% passa dessa fase' é o campeão disparado: 12 mil views no TikTok e 1.503 no YouTube Shorts em 1 dia. Prioridade: novos vídeos de desafio 'só X% passa' com fases difíceis diferentes (Cyber, Orbital, Dourada) e repostar n01 nos Shorts já foi feito; próximo vídeo inédito deve repetir esse gancho.",
+ "nota_formatos": "Reels seguem como único formato com alcance orgânico (141 a 184 views); fotos/carrossel ficam perto de 0 (n04 sem curtidas). Priorizar Reels; nas imagens, testar carrossel com gancho forte. 27/12: n05 (ranking, Reel) é o melhor da semana com 220 views; repetir formato ranking/top com variação. Comentários genuínos em posts de devs indie BR trouxeram 2 seguidores (trevo_jogo, o.fabricio.souza). 28/12: n01 'Só 1% passa dessa fase' é o campeão disparado: 12 mil views no TikTok e 1.503 no YouTube Shorts em 1 dia. Prioridade: novos vídeos de desafio 'só X% passa' com fases difíceis diferentes (Cyber, Orbital, Dourada) e repostar n01 nos Shorts já foi feito; próximo vídeo inédito deve repetir esse gancho. 29/12: n01 segue campeão (TikTok 12 mil, YouTube 1.705). n07 (loop) rendeu 644 no YouTube e 125 no Instagram, mas 0 no TikTok. Shorts do YouTube é a rede que mais cresce para vídeos novos. Próximo vídeo inédito: repetir o gancho 'só 1% passa' em outra fase difícil (n09 amanhã é desafio de contagem, formato parecido).",
  "impulsionamentos": [
   {
    "rede": "instagram",
