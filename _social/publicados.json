@@ -52,6 +52,12 @@
    "data": "2026-12-29",
    "link": "https://www.instagram.com/blockscend.game/p/Dhh0ahTSRyz/",
    "comentarios": "desativados (conferido)"
+  },
+  {
+   "id": "n09",
+   "data": "2026-12-30",
+   "link": "https://www.instagram.com/blockscend.game/reel/DhkZRq6SZ-I/",
+   "comentarios": "desativados (conferido)"
   }
  ],
  "tiktok": [
@@ -102,6 +108,11 @@
    "id": "n08",
    "data": "2026-12-29",
    "nota": "foto com som Sunrise; comentários desmarcados; sem 'Divulgue/Sua marca'; conteúdo sob análise logo após publicar"
+  },
+  {
+   "id": "n09",
+   "data": "2026-12-30",
+   "nota": "capa com o título; som Avenida (Normal) - GVVN; comentários desmarcados; 'Divulgue o conteúdo' > 'Sua marca' ligado (pedido do prompt do Alexandre)"
   }
  ],
  "youtube": [
@@ -120,6 +131,12 @@
    "id": "n03",
    "data": "2026-12-29",
    "link": "https://youtube.com/shorts/OzMidpBUyC0",
+   "comentarios": "desativados"
+  },
+  {
+   "id": "n09",
+   "data": "2026-12-30",
+   "link": "https://youtube.com/shorts/8OB_M80hz8c",
    "comentarios": "desativados"
   }
  ]

@@ -20,7 +20,8 @@
    "status": "enviada",
    "resposta_2026-12-27": "sem resposta",
    "resposta_2026-12-28": "sem resposta",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "tgs_244_",
@@ -31,7 +32,8 @@
    "status": "enviada",
    "resposta_2026-12-27": "sem resposta",
    "resposta_2026-12-28": "sem resposta",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "jeffy_g4mer",
@@ -57,7 +59,8 @@
    "data": "2026-12-27",
    "status": "enviada",
    "resposta_2026-12-28": "sem resposta",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "jh012.ofc",
@@ -67,7 +70,8 @@
    "data": "2026-12-27",
    "status": "enviada",
    "resposta_2026-12-28": "sem resposta",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "icbrowofc",
@@ -77,7 +81,8 @@
    "data": "2026-12-27",
    "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)",
    "resposta_2026-12-28": "sem resposta",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "jean_gamer.7",
@@ -87,7 +92,8 @@
    "data": "2026-12-27",
    "status": "enviada",
    "resposta_2026-12-28": "sem resposta",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "r7__grau",
@@ -97,7 +103,8 @@
    "data": "2026-12-27",
    "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)",
    "resposta_2026-12-28": "sem resposta",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "ocabecatv",
@@ -106,7 +113,8 @@
    "perfil": "gamer BR, gameplay de jogos de moto/grau, 300 mil no YouTube",
    "data": "2026-12-28",
    "status": "enviada",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "canalsrjp",
@@ -115,7 +123,8 @@
    "perfil": "gamer BR de jogos mobile (MU Origin 3, Pokémon GO)",
    "data": "2026-12-28",
    "status": "enviada",
-   "resposta_2026-12-29": "sem resposta"
+   "resposta_2026-12-29": "sem resposta",
+   "resposta_2026-12-30": "sem resposta"
   },
   {
    "ig": "santosgrauu_",
@@ -131,6 +140,23 @@
    "seguidores": "8,2 mil",
    "perfil": "comunidade BR de competitivo e novidades de jogos mobile",
    "data": "2026-12-29",
+   "status": "enviada",
+   "resposta_2026-12-30": "sem resposta"
+  },
+  {
+   "ig": "primugamer",
+   "nome": "Primu",
+   "seguidores": "29,2 mil",
+   "perfil": "youtuber BR de Minecraft (desafios, curiosidades)",
+   "data": "2026-12-30",
+   "status": "não entregue: conta não aceita pedidos de mensagem"
+  },
+  {
+   "ig": "playerakkizy",
+   "nome": "Akkizy",
+   "seguidores": "10,5 mil",
+   "perfil": "criador BR de Minecraft (mods, skins), parcerias por e-mail",
+   "data": "2026-12-30",
    "status": "enviada"
   }
  ],
@@ -449,6 +475,31 @@
    "ig": "apkgames26",
    "motivo": "perfil de APKs",
    "data": "2026-12-29"
+  },
+  {
+   "ig": "topjogosandroid2.0",
+   "motivo": "17 mil, mas bio manda baixar jogos por link encurtado (possível APK)",
+   "data": "2026-12-30"
+  },
+  {
+   "ig": "vz.gamer_7",
+   "motivo": "46 mil, bio 'baixe os jogos no link' (possível APK)",
+   "data": "2026-12-30"
+  },
+  {
+   "ig": "rominho.crazy",
+   "motivo": "21 mil, mas foco em simulador de caminhão de PC",
+   "data": "2026-12-30"
+  },
+  {
+   "ig": "g2games",
+   "motivo": "6,8 mil, foco em mods",
+   "data": "2026-12-30"
+  },
+  {
+   "ig": "rplaygamesoficial",
+   "motivo": "estúdio de jogos, não é criador",
+   "data": "2026-12-30"
   }
  ],
  "comentarios_feitos": [
