@@ -21,7 +21,8 @@
    "resposta_2026-12-27": "sem resposta",
    "resposta_2026-12-28": "sem resposta",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "tgs_244_",
@@ -33,7 +34,8 @@
    "resposta_2026-12-27": "sem resposta",
    "resposta_2026-12-28": "sem resposta",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "jeffy_g4mer",
@@ -60,7 +62,8 @@
    "status": "enviada",
    "resposta_2026-12-28": "sem resposta",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "jh012.ofc",
@@ -71,7 +74,8 @@
    "status": "enviada",
    "resposta_2026-12-28": "sem resposta",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "respondeu 'Opa' e 'Bom dia' (30/12), ainda sem aceitar; Alexandre avisado para responder"
   },
   {
    "ig": "icbrowofc",
@@ -82,7 +86,8 @@
    "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)",
    "resposta_2026-12-28": "sem resposta",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "jean_gamer.7",
@@ -93,7 +98,8 @@
    "status": "enviada",
    "resposta_2026-12-28": "sem resposta",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "r7__grau",
@@ -104,7 +110,8 @@
    "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)",
    "resposta_2026-12-28": "sem resposta",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "ocabecatv",
@@ -114,7 +121,8 @@
    "data": "2026-12-28",
    "status": "enviada",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "canalsrjp",
@@ -124,7 +132,8 @@
    "data": "2026-12-28",
    "status": "enviada",
    "resposta_2026-12-29": "sem resposta",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "santosgrauu_",
@@ -141,7 +150,8 @@
    "perfil": "comunidade BR de competitivo e novidades de jogos mobile",
    "data": "2026-12-29",
    "status": "enviada",
-   "resposta_2026-12-30": "sem resposta"
+   "resposta_2026-12-30": "sem resposta",
+   "resposta_2026-12-31": "sem resposta"
   },
   {
    "ig": "primugamer",
@@ -157,6 +167,47 @@
    "seguidores": "10,5 mil",
    "perfil": "criador BR de Minecraft (mods, skins), parcerias por e-mail",
    "data": "2026-12-30",
+   "status": "enviada",
+   "resposta_2026-12-31": "sem resposta"
+  },
+  {
+   "ig": "ruhtrabr7",
+   "nome": "Ruhtra",
+   "seguidores": "9,5 mil",
+   "perfil": "gamer BR de Minecraft, Fortnite e GTA (YouTube)",
+   "data": "2026-12-31",
+   "status": "enviada"
+  },
+  {
+   "ig": "peedroca.st",
+   "nome": "Peedroca",
+   "seguidores": "21,4 mil",
+   "perfil": "criador BR de Minecraft (machinimas, série O Escolhido)",
+   "data": "2026-12-31",
+   "status": "enviada"
+  },
+  {
+   "ig": "anexojoga",
+   "nome": "Anexo",
+   "seguidores": "11,5 mil",
+   "perfil": "criador BR de Minecraft, 200 mil no YouTube",
+   "data": "2026-12-31",
+   "status": "enviada; aviso 'nem todos podem mandar mensagem' (pode ter ido para pedidos)"
+  },
+  {
+   "ig": "larysoller",
+   "nome": "Lary",
+   "seguidores": "11,3 mil",
+   "perfil": "youtuber BR de games e vlogs, dubladora",
+   "data": "2026-12-31",
+   "status": "enviada"
+  },
+  {
+   "ig": "iamviquis",
+   "nome": "Viquis",
+   "seguidores": "40,6 mil",
+   "perfil": "criadora BR de cozy games (PC, console e celular)",
+   "data": "2026-12-31",
    "status": "enviada"
   }
  ],
@@ -500,6 +551,26 @@
    "ig": "rplaygamesoficial",
    "motivo": "estúdio de jogos, não é criador",
    "data": "2026-12-30"
+  },
+  {
+   "ig": "ogregoyt",
+   "motivo": "40 mil, BR, mas conteúdo de PC/setup",
+   "data": "2026-12-31"
+  },
+  {
+   "ig": "vvolfyt",
+   "motivo": "12 mil, mas em inglês (terror)",
+   "data": "2026-12-31"
+  },
+  {
+   "ig": "leaguemaxclipes",
+   "motivo": "17 mil, página de clipes de um jogo (marca, não criador)",
+   "data": "2026-12-31"
+  },
+  {
+   "ig": "pior_gamedev",
+   "motivo": "7,2 mil, perfil gerado por IA",
+   "data": "2026-12-31"
   }
  ],
  "comentarios_feitos": [

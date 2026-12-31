@@ -146,8 +146,30 @@
    ],
    "origem": "Short do dia",
    "legenda": "Conte os pulos em 5 segundos ⏱️ Acertou? #shorts"
+  },
+  {
+   "data": "2026-12-31",
+   "post": "n10",
+   "arquivos": [
+    "media2/n10_1.jpg",
+    "media2/n10_2.jpg",
+    "media2/n10_3.jpg"
+   ],
+   "origem": "arte (bingo)",
+   "legenda": "Bingo do Blockscend 🎯",
+   "som_tiktok": "So Cute - Audiosphere"
+  },
+  {
+   "data": "2026-12-31",
+   "post": "n05",
+   "rede": "youtube",
+   "arquivos": [
+    "media2/n05.mp4"
+   ],
+   "origem": "repost Short (dia de imagem)",
+   "legenda": "Ranking: os 7 mundos do mais fácil ao mais difícil 🏆 Concorda? #shorts"
   }
  ],
- "ultimo_tipo": "video",
+ "ultimo_tipo": "carrossel",
  "ultimo_video_inedito": "2026-12-28"
 }

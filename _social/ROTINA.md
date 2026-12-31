@@ -45,3 +45,7 @@ Nada de comprar seguidores/curtidas, robôs, apps de automação, "follow/unfoll
 - Todo dia, seguir de volta TODOS os novos seguidores do perfil do jogo no Instagram (instagram.com/blockscend.game/followers/, botão "Seguir" ao lado do nome) e no TikTok (perfil > Seguidores > "Siga de volta"), com pausas de 5 a 10 s entre cada um. Exceção: não seguir a conta pessoal do Alexandre (xandytiradao). Esses follow-backs contam no limite diário de seguir (máx. 15 por dia no total; se passar, continua no dia seguinte).
 - TikTok: ao seguir de volta, a pessoa vira "amiga" e a conta está com comentários para "Amigos". Por isso, em TODO post do TikTok desmarcar "Comentário" antes de publicar (hoje: 0 publicações aceitam comentários).
 - 29/12: seguidos de volta no Instagram darknessofficialremember e masterbuilder.game (trevo_jogo e o.fabricio.souza já eram seguidos); no TikTok, Moisés (user80076077634781).
+
+## Curtidas no Instagram (31/12)
+- Na página do post, o primeiro svg "Curtir" do DOM costuma ser o coração de um COMENTÁRIO (12 px). O do post é o svg "Curtir" com altura de 24 px (barra de ações). Localizar por JS (filtrar altura >= 20), converter para coordenadas da tela e dar clique real do mouse; conferir depois que virou "Descurtir".
+- Antes de comentar num post, ler os comentários: se a conta do jogo já comentou ali, escolher outro post.

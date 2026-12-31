@@ -58,6 +58,12 @@
    "data": "2026-12-30",
    "link": "https://www.instagram.com/blockscend.game/reel/DhkZRq6SZ-I/",
    "comentarios": "desativados (conferido)"
+  },
+  {
+   "id": "n10",
+   "data": "2026-12-31",
+   "link": "https://www.instagram.com/blockscend.game/p/Dhm9yV3Edz2/",
+   "comentarios": "desativados (conferido)"
   }
  ],
  "tiktok": [
@@ -113,6 +119,11 @@
    "id": "n09",
    "data": "2026-12-30",
    "nota": "capa com o título; som Avenida (Normal) - GVVN; comentários desmarcados; 'Divulgue o conteúdo' > 'Sua marca' ligado (pedido do prompt do Alexandre)"
+  },
+  {
+   "id": "n10",
+   "data": "2026-12-31",
+   "nota": "carrossel (aba Fotos) com som So Cute - Audiosphere; comentários desmarcados; 'Divulgue o conteúdo' > 'Sua marca' ligado; conteúdo sob análise logo após publicar"
   }
  ],
  "youtube": [
@@ -137,6 +148,12 @@
    "id": "n09",
    "data": "2026-12-30",
    "link": "https://youtube.com/shorts/8OB_M80hz8c",
+   "comentarios": "desativados"
+  },
+  {
+   "id": "n05",
+   "data": "2026-12-31",
+   "link": "https://youtube.com/shorts/5xr9ENBJn_c",
    "comentarios": "desativados"
   }
  ]
