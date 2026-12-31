@@ -49,3 +49,7 @@ Nada de comprar seguidores/curtidas, robôs, apps de automação, "follow/unfoll
 ## Curtidas no Instagram (31/12)
 - Na página do post, o primeiro svg "Curtir" do DOM costuma ser o coração de um COMENTÁRIO (12 px). O do post é o svg "Curtir" com altura de 24 px (barra de ações). Localizar por JS (filtrar altura >= 20), converter para coordenadas da tela e dar clique real do mouse; conferir depois que virou "Descurtir".
 - Antes de comentar num post, ler os comentários: se a conta do jogo já comentou ali, escolher outro post.
+
+## Respostas às DMs (autorizado pelo Alexandre, 31/12)
+- Pode responder a TODOS os criadores que responderem às DMs, sem pedir aprovação: sempre agradecendo e convidando para conhecer o jogo (grátis na Play Store; se topar mostrar, oferecer um código do Pacote Completo). Tom simpático e curto, sem pressão, sem link. Se aceitar o código, avisar o Alexandre (SendUserMessage + PushNotification) para enviar.
+- Antes de mandar a DM padrão (que fala de "vídeos de jogos mobile"), conferir que o criador posta jogos de CELULAR. Em 31/12 a larysoller respondeu que joga no PC; criadores só de PC ficam de fora.
