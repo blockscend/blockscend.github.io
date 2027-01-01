@@ -64,6 +64,12 @@
    "data": "2026-12-31",
    "link": "https://www.instagram.com/blockscend.game/p/Dhm9yV3Edz2/",
    "comentarios": "desativados (conferido)"
+  },
+  {
+   "id": "n11",
+   "data": "2027-01-01",
+   "link": "https://www.instagram.com/blockscend.game/reel/Dhpiyc2ybqT/",
+   "comentarios": "desativados (conferido: sem campo de comentário)"
   }
  ],
  "tiktok": [
@@ -124,6 +130,11 @@
    "id": "n10",
    "data": "2026-12-31",
    "nota": "carrossel (aba Fotos) com som So Cute - Audiosphere; comentários desmarcados; 'Divulgue o conteúdo' > 'Sua marca' ligado; conteúdo sob análise logo após publicar"
+  },
+  {
+   "id": "n11",
+   "data": "2027-01-01",
+   "nota": "som Heavy Tamborzão Hype; comentários desmarcados; 'Divulgue o conteúdo' > 'Sua marca' ligado; ficou 'Processando' logo após publicar"
   }
  ],
  "youtube": [
@@ -154,6 +165,12 @@
    "id": "n05",
    "data": "2026-12-31",
    "link": "https://youtube.com/shorts/5xr9ENBJn_c",
+   "comentarios": "desativados"
+  },
+  {
+   "id": "n11",
+   "data": "2027-01-01",
+   "link": "https://youtube.com/shorts/FRTU0DpXLAc",
    "comentarios": "desativados"
   }
  ]
