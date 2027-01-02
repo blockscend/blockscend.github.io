@@ -70,6 +70,12 @@
    "data": "2027-01-01",
    "link": "https://www.instagram.com/blockscend.game/reel/Dhpiyc2ybqT/",
    "comentarios": "desativados (conferido: sem campo de comentário)"
+  },
+  {
+   "id": "n12",
+   "data": "2027-01-02",
+   "link": "https://www.instagram.com/blockscend.game/p/DhsHVC5H9ka/",
+   "comentarios": "desativados (conferido: sem campo de comentário)"
   }
  ],
  "tiktok": [
@@ -135,6 +141,11 @@
    "id": "n11",
    "data": "2027-01-01",
    "nota": "som Heavy Tamborzão Hype; comentários desmarcados; 'Divulgue o conteúdo' > 'Sua marca' ligado; ficou 'Processando' logo após publicar"
+  },
+  {
+   "id": "n12",
+   "data": "2027-01-02",
+   "nota": "carrossel (aba Fotos) com som Fighter (Instrumental) - ROKKA; comentários desmarcados; 'Divulgue o conteúdo' > 'Sua marca' ligado; conteúdo sob análise logo após publicar"
   }
  ],
  "youtube": [
@@ -172,6 +183,13 @@
    "data": "2027-01-01",
    "link": "https://youtube.com/shorts/FRTU0DpXLAc",
    "comentarios": "desativados"
+  },
+  {
+   "id": "dia06",
+   "data": "2027-01-02",
+   "link": "https://youtube.com/shorts/WkG3DR3ojws",
+   "comentarios": "desativados",
+   "nota": "repost do banco antigo (dia de imagem)"
   }
  ]
 }

@@ -179,8 +179,32 @@
    "legenda": "Antes de zerar vs depois de zerar 👑",
    "som_tiktok": "Heavy Tamborzão Hype",
    "youtube_titulo": "Antes de zerar vs depois de zerar 👑 Em qual fase você está? #shorts"
+  },
+  {
+   "data": "2027-01-02",
+   "post": "n12",
+   "arquivos": [
+    "media2/n12_1.jpg",
+    "media2/n12_2.jpg",
+    "media2/n12_3.jpg",
+    "media2/n12_4.jpg",
+    "media2/n12_5.jpg"
+   ],
+   "origem": "arte (batalha de roupas)",
+   "legenda": "Batalha de roupas: escolhe 1 de cada duelo ⚔️",
+   "som_tiktok": "Fighter (Instrumental) - ROKKA"
+  },
+  {
+   "data": "2027-01-02",
+   "post": "dia06",
+   "rede": "youtube",
+   "arquivos": [
+    "media/dia06.mp4"
+   ],
+   "origem": "repost Short (dia de imagem, banco antigo)",
+   "legenda": "Desafio: passe esse trecho sem cair 🔥 Você consegue? #shorts"
   }
  ],
- "ultimo_tipo": "video",
+ "ultimo_tipo": "carrossel",
  "ultimo_video_inedito": "2026-12-28"
 }
